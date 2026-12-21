@@ -672,6 +672,104 @@
 
     <details class="panel">
       <summary>
+        <span class="panel-num">+</span>
+        <span class="panel-title"><span class="lang-en">-ER and -IR verbs · the other two families</span><span class="lang-zh">-ER 和 -IR 动词 · 另外两类</span></span>
+        <svg class="panel-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+      </summary>
+      <div class="panel-body">
+        <p class="lang-en-block">You know the -AR family. Spanish has two more families. They share almost all endings, so the step is small.</p>
+        <p class="lang-zh-block">你已经学过 -AR 动词。西语还有另外两类，它们的词尾几乎一样，所以这一步很小。</p>
+        <table>
+          <tr><th>Pronoun</th><th>COMER (-ER)</th><th>VIVIR (-IR)</th></tr>
+          <tr><td>yo</td><td>com<strong>o</strong></td><td>viv<strong>o</strong></td></tr>
+          <tr><td>tú</td><td>com<strong>es</strong></td><td>viv<strong>es</strong></td></tr>
+          <tr><td>él / ella / usted</td><td>com<strong>e</strong></td><td>viv<strong>e</strong></td></tr>
+          <tr><td>nosotros/as</td><td>com<strong>emos</strong></td><td>viv<strong>imos</strong></td></tr>
+          <tr><td>vosotros/as</td><td>com<strong>éis</strong></td><td>viv<strong>ís</strong></td></tr>
+          <tr><td>ellos/as / ustedes</td><td>com<strong>en</strong></td><td>viv<strong>en</strong></td></tr>
+        </table>
+        <div class="note-box">
+          <p class="lang-en-block">💡 -ER and -IR differ <strong>only</strong> in nosotros (-emos / -imos) and vosotros (-éis / -ís). Everything else is the same.</p>
+          <p class="lang-zh-block">💡 -ER 和 -IR <strong>只</strong>在 nosotros（-emos / -imos）和 vosotros（-éis / -ís）上不同，其余完全一样。</p>
+        </div>
+        <table>
+          <tr><th>Spanish</th><th>English</th><th>中文</th></tr>
+          <tr><td><strong>comer</strong></td><td>to eat</td><td>吃</td></tr>
+          <tr><td><strong>beber</strong></td><td>to drink</td><td>喝</td></tr>
+          <tr><td><strong>leer</strong></td><td>to read</td><td>读</td></tr>
+          <tr><td><strong>aprender</strong></td><td>to learn</td><td>学习</td></tr>
+          <tr><td><strong>correr</strong></td><td>to run</td><td>跑步</td></tr>
+          <tr><td><strong>vender</strong></td><td>to sell</td><td>卖</td></tr>
+          <tr><td><strong>vivir</strong></td><td>to live</td><td>居住</td></tr>
+          <tr><td><strong>escribir</strong></td><td>to write</td><td>写</td></tr>
+          <tr><td><strong>abrir</strong></td><td>to open</td><td>打开</td></tr>
+          <tr><td><strong>recibir</strong></td><td>to receive</td><td>收到</td></tr>
+          <tr><td><strong>compartir</strong></td><td>to share</td><td>分享</td></tr>
+        </table>
+        <h4><span class="lang-en">Quick practice — -ER / -IR verbs</span><span class="lang-zh">快速练习 — -ER / -IR 动词</span></h4>
+        <div style="margin-top:16px;">
+          <div class="ser-drill">
+            <div class="sd-prog"><div class="sd-prog-fill" id="eri-progFill"></div></div>
+            <div class="sd-card" id="eri-qWrap">
+              <div class="sd-prompt" id="eri-prompt"></div>
+              <input class="sd-input" id="eri-input" type="text" placeholder="conjugation..." autocomplete="off" autocorrect="off" spellcheck="false">
+              <div class="sd-fb" id="eri-fb"></div>
+              <div class="sd-btns">
+                <button class="sd-btn sd-check" id="eri-checkBtn">Check</button>
+                <button class="sd-btn sd-next" id="eri-nextBtn" style="display:none;">Next →</button>
+              </div>
+            </div>
+            <div class="sd-summary" id="eri-summary" style="display:none;">
+              <div class="sd-sum-score" id="eri-sumScore"></div>
+              <button class="sd-btn sd-retry" id="eri-retryBtn">↩ Try again</button>
+            </div>
+          </div>
+        </div>
+        <script>
+        (function(){
+          var data = [{"prompt": "Yo ___ (comer) pan en el desayuno.", "answer": "como"}, {"prompt": "Tú ___ (beber) agua.", "answer": "bebes"}, {"prompt": "Ella ___ (leer) un libro.", "answer": "lee"}, {"prompt": "Nosotros ___ (aprender) español.", "answer": "aprendemos"}, {"prompt": "Ellos ___ (vivir) en Madrid.", "answer": "viven"}, {"prompt": "Yo ___ (escribir) un correo.", "answer": "escribo"}, {"prompt": "Tú ___ (abrir) la puerta.", "answer": "abres"}, {"prompt": "Nosotros ___ (vivir) cerca del centro.", "answer": "vivimos"}, {"prompt": "Vosotros ___ (comer) mucho.", "answer": "coméis", "alt": ["comeis"]}, {"prompt": "Él ___ (correr) por la mañana.", "answer": "corre"}, {"prompt": "Ustedes ___ (recibir) muchos mensajes.", "answer": "reciben"}, {"prompt": "Yo ___ (leer) el periódico.", "answer": "leo"}, {"prompt": "Ella ___ (vender) flores.", "answer": "vende"}, {"prompt": "Nosotras ___ (compartir) un piso.", "answer": "compartimos"}];
+          var P = 'eri';
+          function $(s){ return document.getElementById(P+'-'+s); }
+          function norm(s){ return s.trim().toLowerCase().replace(/\s+/g,' ')
+            .replace(/á/g,'a').replace(/é/g,'e').replace(/í/g,'i').replace(/ó/g,'o').replace(/ú/g,'u').replace(/¿|\?/g,''); }
+          function shuffle(a){ for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;} return a; }
+          var deck = shuffle(data.slice()), idx = 0, correct = 0;
+          function show(){
+            $('prompt').textContent = deck[idx].prompt;
+            $('input').value=''; $('fb').textContent=''; $('fb').style.color='';
+            $('checkBtn').style.display='inline-block'; $('nextBtn').style.display='none';
+            $('input').disabled=false; $('input').focus();
+            $('progFill').style.width=(idx/deck.length*100)+'%';
+          }
+          function check(){
+            var d=deck[idx], v=norm($('input').value);
+            var ok = v===norm(d.answer) || (d.alt && d.alt.some(function(a){return v===norm(a);}));
+            if(ok){ correct++; $('fb').style.color='var(--green,#38763a)'; $('fb').textContent='✓ '+d.answer; }
+            else { $('fb').style.color='#ae3020'; $('fb').textContent='✗  '+d.answer; }
+            $('input').disabled=true; $('checkBtn').style.display='none'; $('nextBtn').style.display='inline-block';
+          }
+          function next(){
+            idx++;
+            if(idx>=deck.length){ $('qWrap').style.display='none'; $('summary').style.display='block';
+              $('progFill').style.width='100%'; $('sumScore').textContent=correct+' / '+deck.length; }
+            else show();
+          }
+          $('checkBtn').addEventListener('click',check);
+          $('nextBtn').addEventListener('click',next);
+          $('input').addEventListener('keydown',function(e){ if(e.key==='Enter'){ if(!$('input').disabled) check(); else next(); }});
+          $('retryBtn').addEventListener('click',function(){
+            deck=shuffle(data.slice()); idx=0; correct=0;
+            $('qWrap').style.display=''; $('summary').style.display='none'; show();
+          });
+          show();
+        })();
+        </script>
+
+      </div>
+    </details>
+
+    <details class="panel">
+      <summary>
         <span class="panel-num">9</span>
         <span class="panel-title"><span class="lang-en">Homework</span><span class="lang-zh">课后作业</span></span>
         <svg class="panel-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>

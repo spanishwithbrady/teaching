@@ -456,6 +456,98 @@
 
     <details class="panel">
       <summary>
+        <span class="panel-num">+</span>
+        <span class="panel-title"><span class="lang-en">First action verbs · trabajo, estudio, vivo, hablo</span><span class="lang-zh">最初的动作动词 · trabajo, estudio, vivo, hablo</span></span>
+        <svg class="panel-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+      </summary>
+      <div class="panel-body">
+        <p class="lang-en-block">With SER you say what you <strong>are</strong>. With these verbs you say what you <strong>do</strong>. For now, learn them as ready-made chunks — the full system comes in Unit 9.</p>
+        <p class="lang-zh-block">用 SER 说你<strong>是</strong>什么；用这些动词说你<strong>做</strong>什么。现在先当作固定短语来记——完整的变位规则在第 9 单元。</p>
+        <table>
+          <tr><th>Spanish</th><th>English</th><th>中文</th></tr>
+          <tr><td><strong>Trabajo</strong> en un hospital. / <strong>Trabajo</strong> como profesor.</td><td>I work in a hospital. / I work as a teacher.</td><td>我在医院工作。/ 我当老师。</td></tr>
+          <tr><td><strong>Estudio</strong> psicología.</td><td>I study psychology.</td><td>我学心理学。</td></tr>
+          <tr><td><strong>Vivo</strong> en Nijmegen.</td><td>I live in Nijmegen.</td><td>我住在奈梅亨。</td></tr>
+          <tr><td><strong>Hablo</strong> español e inglés.</td><td>I speak Spanish and English.</td><td>我说西班牙语和英语。</td></tr>
+        </table>
+        <h4><span class="lang-en">The matching questions (tú)</span><span class="lang-zh">对应的问句（tú）</span></h4>
+        <table>
+          <tr><th>Spanish</th><th>English</th><th>中文</th></tr>
+          <tr><td>¿Dónde <strong>trabajas</strong>?</td><td>Where do you work?</td><td>你在哪里工作？</td></tr>
+          <tr><td>¿Qué <strong>estudias</strong>?</td><td>What do you study?</td><td>你学什么？</td></tr>
+          <tr><td>¿Dónde <strong>vives</strong>?</td><td>Where do you live?</td><td>你住在哪里？</td></tr>
+          <tr><td>¿Qué idiomas <strong>hablas</strong>?</td><td>What languages do you speak?</td><td>你说哪些语言？</td></tr>
+        </table>
+        <div class="note-box">
+          <p class="lang-en-block">💡 Pattern to notice: <strong>yo → -o</strong> (trabajo, estudio, vivo, hablo). <strong>tú → -as / -es</strong> (trabajas, estudias, vives, hablas). Do not worry about why yet — just copy the pattern.</p>
+          <p class="lang-zh-block">💡 先留意规律：<strong>yo → -o</strong>（trabajo, estudio, vivo, hablo）。<strong>tú → -as / -es</strong>（trabajas, estudias, vives, hablas）。现在不用管原因——照着模仿就行。</p>
+        </div>
+        <h4><span class="lang-en">Quick practice — yo form</span><span class="lang-zh">快速练习 — yo 形式</span></h4>
+        <div style="margin-top:16px;">
+          <div class="ser-drill">
+            <div class="sd-prog"><div class="sd-prog-fill" id="yo-progFill"></div></div>
+            <div class="sd-card" id="yo-qWrap">
+              <div class="sd-prompt" id="yo-prompt"></div>
+              <input class="sd-input" id="yo-input" type="text" placeholder="yo form..." autocomplete="off" autocorrect="off" spellcheck="false">
+              <div class="sd-fb" id="yo-fb"></div>
+              <div class="sd-btns">
+                <button class="sd-btn sd-check" id="yo-checkBtn">Check</button>
+                <button class="sd-btn sd-next" id="yo-nextBtn" style="display:none;">Next →</button>
+              </div>
+            </div>
+            <div class="sd-summary" id="yo-summary" style="display:none;">
+              <div class="sd-sum-score" id="yo-sumScore"></div>
+              <button class="sd-btn sd-retry" id="yo-retryBtn">↩ Try again</button>
+            </div>
+          </div>
+        </div>
+        <script>
+        (function(){
+          var data = [{"prompt": "Yo ___ (trabajar) en un hospital.", "answer": "trabajo"}, {"prompt": "Yo ___ (estudiar) medicina.", "answer": "estudio"}, {"prompt": "Yo ___ (vivir) en Madrid.", "answer": "vivo"}, {"prompt": "Yo ___ (hablar) inglés.", "answer": "hablo"}, {"prompt": "Yo ___ (vivir) en México.", "answer": "vivo"}, {"prompt": "Yo ___ (trabajar) como ingeniero.", "answer": "trabajo"}, {"prompt": "Yo ___ (estudiar) español.", "answer": "estudio"}, {"prompt": "Yo ___ (hablar) chino.", "answer": "hablo"}];
+          var P = 'yo';
+          function $(s){ return document.getElementById(P+'-'+s); }
+          function norm(s){ return s.trim().toLowerCase().replace(/\s+/g,' ')
+            .replace(/á/g,'a').replace(/é/g,'e').replace(/í/g,'i').replace(/ó/g,'o').replace(/ú/g,'u').replace(/¿|\?/g,''); }
+          function shuffle(a){ for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;} return a; }
+          var deck = shuffle(data.slice()), idx = 0, correct = 0;
+          function show(){
+            $('prompt').textContent = deck[idx].prompt;
+            $('input').value=''; $('fb').textContent=''; $('fb').style.color='';
+            $('checkBtn').style.display='inline-block'; $('nextBtn').style.display='none';
+            $('input').disabled=false; $('input').focus();
+            $('progFill').style.width=(idx/deck.length*100)+'%';
+          }
+          function check(){
+            var d=deck[idx], v=norm($('input').value);
+            var ok = v===norm(d.answer) || (d.alt && d.alt.some(function(a){return v===norm(a);}));
+            if(ok){ correct++; $('fb').style.color='var(--green,#38763a)'; $('fb').textContent='✓ '+d.answer; }
+            else { $('fb').style.color='#ae3020'; $('fb').textContent='✗  '+d.answer; }
+            $('input').disabled=true; $('checkBtn').style.display='none'; $('nextBtn').style.display='inline-block';
+          }
+          function next(){
+            idx++;
+            if(idx>=deck.length){ $('qWrap').style.display='none'; $('summary').style.display='block';
+              $('progFill').style.width='100%'; $('sumScore').textContent=correct+' / '+deck.length; }
+            else show();
+          }
+          $('checkBtn').addEventListener('click',check);
+          $('nextBtn').addEventListener('click',next);
+          $('input').addEventListener('keydown',function(e){ if(e.key==='Enter'){ if(!$('input').disabled) check(); else next(); }});
+          $('retryBtn').addEventListener('click',function(){
+            deck=shuffle(data.slice()); idx=0; correct=0;
+            $('qWrap').style.display=''; $('summary').style.display='none'; show();
+          });
+          show();
+        })();
+        </script>
+        <p class="lang-en-block"><strong>Speaking:</strong> answer these four questions about yourself, then ask them to a partner: ¿Dónde trabajas? ¿Qué estudias? ¿Dónde vives? ¿Qué idiomas hablas?</p>
+        <p class="lang-zh-block"><strong>口语：</strong>回答这四个关于你自己的问题，然后问搭档：¿Dónde trabajas? ¿Qué estudias? ¿Dónde vives? ¿Qué idiomas hablas?</p>
+
+      </div>
+    </details>
+
+    <details class="panel">
+      <summary>
         <span class="panel-num">9</span>
         <span class="panel-title"><span class="lang-en">Homework</span><span class="lang-zh">课后作业</span></span>
         <svg class="panel-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
