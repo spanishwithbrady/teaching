@@ -1224,7 +1224,8 @@ document.querySelectorAll("[data-plan]").forEach(b=>b.onclick=()=>{
 });
 // locked sections
 let lockedFor=null;
-function gate(id){
+const OPEN_ALL=true; // true = every section open (preview). false = plans lock sections again.
+function gate(id){ if(OPEN_ALL) return false;
  const t=TABS.find(x=>x[0]===id); if(!t) return false;
  const need=needOf(t[2]); if(need==="free") return false;
  if(acct && rank[acct.plan]>=rank[need]) return false;
