@@ -386,13 +386,53 @@ footer.ft .in{max-width:var(--max);margin:0 auto}
 .fcols a:hover{color:#fff}
 .fcols .dim{opacity:.55}
 .fbot{border-top:1px solid #3a1a3f;margin-top:30px;padding-top:18px;font-size:12.5px;color:#b794a6}
+
+/* ---- accounts (preview) ---- */
+.acct{position:relative;display:none}
+.acct.on{display:block}
+.acct>button{display:flex;align-items:center;gap:8px;font:inherit;font-size:14px;font-weight:600;background:#fff;border:1.5px solid var(--ink);color:var(--ink);padding:4px 12px 4px 4px;border-radius:999px;cursor:pointer}
+.acct .av{width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+.acct .pn{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--milk);background:var(--soft);padding:2px 7px;border-radius:999px}
+.amenu{position:absolute;right:0;top:calc(100% + 8px);width:260px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 18px 40px -18px rgba(45,10,46,.45);z-index:60;display:none}
+.amenu.open{display:block}
+.amenu .who{font-weight:700;font-size:14px}.amenu .em{font-size:12.5px;color:var(--mute);margin-bottom:10px;word-break:break-all}
+.amenu .lbl{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:10px 0 6px}
+.amenu .pp{display:flex;flex-direction:column;gap:6px}
+.amenu .pp button,.amenu .out{font:inherit;font-size:13.5px;text-align:left;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.amenu .pp button.cur{background:var(--soft);border-color:var(--red);font-weight:700}
+.amenu .out{margin-top:10px;width:100%;text-align:center;font-weight:600}
+.amenu .pv{font-size:11.5px;color:var(--mute);margin-top:8px;line-height:1.4}
+#authBg{position:fixed;inset:0;background:rgba(37,8,42,.55);display:none;align-items:center;justify-content:center;z-index:80;padding:16px}
+#authBg.open{display:flex}
+.auth{background:#fff;border-radius:20px;max-width:400px;width:100%;padding:26px 24px 20px;box-shadow:0 30px 70px -20px rgba(0,0,0,.5);position:relative;max-height:92vh;overflow:auto}
+.auth h3{font-family:var(--serif);font-size:26px;margin:0 0 4px;letter-spacing:-.02em;color:var(--ink)}
+.auth .sub{font-size:14px;color:var(--mute);margin:0 0 14px}
+.auth .x{position:absolute;right:12px;top:10px;border:0;background:none;font-size:24px;line-height:1;cursor:pointer;color:var(--mute)}
+.auth .tabs{display:flex;background:var(--soft);border-radius:999px;padding:4px;margin-bottom:14px}
+.auth .tabs button{flex:1;font:inherit;font-size:14px;font-weight:600;border:0;background:none;padding:8px;border-radius:999px;cursor:pointer;color:var(--mute)}
+.auth .tabs button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.auth label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px;color:var(--ink)}
+.auth input{width:100%;font:inherit;font-size:15px;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);outline:none}
+.auth input:focus{border-color:var(--red)}
+.auth .err{color:#b3261e;font-size:13px;min-height:18px;margin-top:8px}
+.auth .go{width:100%;margin-top:6px}
+.auth .fine{font-size:12px;color:var(--mute);margin-top:12px;line-height:1.45;background:var(--tint);border:1px dashed var(--line);border-radius:10px;padding:8px 10px}
+.auth .lk{font-size:13px;color:var(--mute);text-align:center;margin-top:10px}
+.auth .lk a{color:var(--milk);font-weight:600;cursor:pointer}
+.lockc{text-align:center;padding:34px 18px}
+.lockc .ic{font-size:40px}
+.lockc h2{margin:8px 0 6px}
+.lockc p{max-width:440px;margin:0 auto 16px;color:var(--mute)}
+.lockc .row a{text-decoration:none}.lockc .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+@media (max-width:860px){.top .login{display:none}.top .acct .nm2{display:none}}
 </style>
 
 <header class="top"><div class="in">
  <a class="logo" href="#home"><i>ñ</i><span class="lt">Español con<svg class="hb" viewBox="0 0 3102 1282" role="img" aria-label="Brady"><use href="#hand-brady"/></svg></span></a>
  <nav><a href="#unidad-2">Courses</a><a href="#how">How it works</a><a href="#about">About</a><a href="#plans">Plans</a><a href="#faq">FAQ</a></nav>
  <div class="sp"></div>
- <button class="login" data-soon="Accounts are coming soon.">Log in</button>
+ <button class="login" id="loginBtn">Log in</button>
+ <div class="acct" id="acct"><button id="acctBtn" aria-haspopup="true"><span class="av" id="acctAv">B</span><span class="nm2" id="acctNm">Account</span><span class="pn" id="acctPn">Free</span></button><div class="amenu" id="amenu"></div></div>
  <a class="b2" href="#plans">Book a call</a>
  <a class="b2 fill" href="#unidad-2">Start free</a>
 </div></header>
@@ -460,8 +500,8 @@ footer.ft .in{max-width:var(--max);margin:0 auto}
 <section class="sec" id="plans"><div class="eyebrow">Plans</div><h2 class="hd2">Start free. Add feedback when you want it.</h2>
  <div class="plans">
   <div class="pl"><div class="nm">Free</div><div class="pr">€0</div><ul><li>Unit pages with blanks</li><li>Grammar and tense practice</li><li>Reading with questions</li></ul><a class="b2" href="#unidad-2">Start free</a></div>
-  <div class="pl"><div class="nm">Plus</div><div class="pr">€9<small> / month</small></div><ul><li>Everything in Free</li><li>Extra practice sets</li><li>Vocabulary challenge each unit</li><li>Weekly podcast</li></ul><button class="b2" data-soon="Payments aren't connected yet.">Choose Plus</button></div>
-  <div class="pl hot"><div class="nm">Plus + feedback</div><div class="pr">€29<small> / month</small></div><ul><li>Everything in Plus</li><li>Texts corrected by Brady</li><li>Speaking corrected, written and spoken</li></ul><button class="b2 fill" data-soon="Payments aren't connected yet.">Choose feedback</button></div>
+  <div class="pl"><div class="nm">Plus</div><div class="pr">€9<small> / month</small></div><ul><li>Everything in Free</li><li>Extra practice sets</li><li>Vocabulary challenge each unit</li><li>Weekly podcast</li></ul><button class="b2" data-plan="plus">Choose Plus</button></div>
+  <div class="pl hot"><div class="nm">Plus + feedback</div><div class="pr">€29<small> / month</small></div><ul><li>Everything in Plus</li><li>Texts corrected by Brady</li><li>Speaking corrected, written and spoken</li></ul><button class="b2 fill" data-plan="fb">Choose feedback</button></div>
   <div class="pl"><div class="nm">30-minute call</div><div class="pr">€15<small> – 20</small></div><ul><li>Level, goals and doubts</li><li>Grammar or speaking practice</li><li>Booked online</li></ul><button class="b2" data-soon="Booking isn't connected yet.">Book a call</button></div>
  </div>
  <div class="draft">Draft prices, still being tested.</div>
@@ -506,6 +546,8 @@ footer.ft .in{max-width:var(--max);margin:0 auto}
  </div>
  <div class="card"><h3>Tu camino</h3><ul class="steps" id="steps"></ul></div>
 </section>
+
+<section class="panel" id="p-lock" hidden><div class="card lockc" id="lockBox"></div></section>
 
 <section class="panel" id="p-repaso" hidden>
  <h2>Repaso</h2><p class="sub">Five questions from Unidad 1. Answer from memory, then check. No translator.</p>
@@ -597,9 +639,23 @@ footer.ft .in{max-width:var(--max);margin:0 auto}
  </div>
 </section>
 
-<div class="foot">Preview version: every section is open. In the real site, Plus and Feedback sections unlock with your plan.</div>
+<div class="foot">Preview version: log in with any email to try it. Plus and Feedback sections unlock with your plan; switch plans in the account menu.</div>
 </div>
 </div>
+<div id="authBg" role="dialog" aria-modal="true" aria-labelledby="authT"><div class="auth">
+ <button class="x" id="authX" aria-label="Close">×</button>
+ <h3 id="authT">Welcome</h3><p class="sub" id="authS"></p>
+ <div class="tabs"><button id="tLog" class="on" type="button">Log in</button><button id="tSign" type="button">Create account</button></div>
+ <form id="authF" novalidate>
+  <div id="fName"><label for="aName">Your name</label><input id="aName" autocomplete="name" placeholder="Maria"></div>
+  <label for="aMail">Email</label><input id="aMail" type="email" autocomplete="email" placeholder="you@example.com">
+  <label for="aPass">Password</label><input id="aPass" type="password" autocomplete="current-password" placeholder="At least 8 characters">
+  <div class="err" id="aErr" role="alert"></div>
+  <button class="b2 fill lg go" id="aGo" type="submit">Log in</button>
+ </form>
+ <div class="lk" id="aLk"></div>
+ <div class="fine"><b>Preview only.</b> No real account is created. Your password is never stored or sent anywhere. This is how signing in will look and feel.</div>
+</div></div>
 <div id="toast" role="status"></div>
 
 <script>
@@ -639,6 +695,7 @@ const SECTION_GROUPS = {repaso:["repaso"],vocab:["nat","prof"],gram:["gram"],tie
  nav.querySelectorAll("button").forEach(b=>b.onclick=()=>show(b.dataset.t));
 })();
 function show(id){
+ if(typeof gate==="function" && gate(id)) id="lock";
  document.querySelectorAll(".panel").forEach(p=>p.hidden = p.id !== "p-"+id);
  document.querySelectorAll("#nav button").forEach(b=>b.setAttribute("aria-selected", b.dataset.t===id));
  window.scrollTo(0,0);
@@ -964,6 +1021,97 @@ $("#hwave").innerHTML=bars(26,1);$("#wv1").innerHTML=bars(22,2);$("#wv3").innerH
 document.querySelectorAll("#wv2 i").forEach(i=>i.style.background="#f0c4d3");
 $("#mscene").innerHTML=sceneSvg("m");
 document.querySelectorAll("[data-soon]").forEach(b=>b.onclick=()=>toast(b.dataset.soon));
+
+// ---------- accounts (preview: no real login) ----------
+const PLANS = {free:"Free", plus:"Plus", fb:"Plus + feedback"};
+let acct = null;
+try { acct = JSON.parse(localStorage.getItem("ecb.acct")||"null"); } catch(e){}
+const saveAcct = () => { try { if(acct) localStorage.setItem("ecb.acct", JSON.stringify(acct)); else localStorage.removeItem("ecb.acct"); } catch(e){} };
+const rank = {free:0, plus:1, fb:2};
+const needOf = tag => tag==="Feedback" ? "fb" : tag==="Plus" ? "plus" : "free";
+let authMode="log", authIntent=null;
+function renderAcct(){
+ const on=!!acct;
+ $("#loginBtn").style.display = on ? "none" : "";
+ $("#acct").classList.toggle("on", on);
+ if(!on){ $("#amenu").classList.remove("open"); return; }
+ $("#acctAv").textContent = (acct.name||acct.email||"?").trim().charAt(0).toUpperCase();
+ $("#acctNm").textContent = acct.name || acct.email.split("@")[0];
+ $("#acctPn").textContent = PLANS[acct.plan];
+ $("#amenu").innerHTML = `<div class="who"></div><div class="em"></div><div class="lbl">Your plan (preview)</div><div class="pp">`+
+  Object.keys(PLANS).map(k=>`<button data-pl="${k}" class="${acct.plan===k?"cur":""}">${PLANS[k]}${acct.plan===k?" ✓":""}</button>`).join("")+
+  `</div><div class="pv">Switch plans here to see what each one unlocks. Real payments come later.</div><button class="out" id="outBtn">Log out</button>`;
+ $("#amenu .who").textContent = acct.name || "Your account"; $("#amenu .em").textContent = acct.email;
+ $("#amenu").querySelectorAll("[data-pl]").forEach(b=>b.onclick=()=>{ acct.plan=b.dataset.pl; saveAcct(); renderAcct(); refreshLock(); toast("Plan switched to "+PLANS[acct.plan]+" (preview)."); });
+ $("#outBtn").onclick=()=>{ acct=null; saveAcct(); renderAcct(); refreshLock(); toast("Logged out."); };
+}
+function setMode(m){
+ authMode=m;
+ $("#tLog").classList.toggle("on",m==="log"); $("#tSign").classList.toggle("on",m==="sign");
+ $("#fName").style.display = m==="sign" ? "" : "none";
+ $("#aGo").textContent = m==="sign" ? "Create free account" : "Log in";
+ $("#authT").textContent = m==="sign" ? "Create your account" : "Welcome back";
+ $("#aPass").autocomplete = m==="sign" ? "new-password" : "current-password";
+ $("#aErr").textContent="";
+ $("#aLk").innerHTML = m==="sign" ? 'Already have an account? <a id="sw">Log in</a>' : 'Forgot your password? <a id="fg">Reset it</a> · New here? <a id="sw">Create account</a>';
+ $("#sw").onclick=()=>setMode(m==="sign"?"log":"sign");
+ const fg=$("#fg"); if(fg) fg.onclick=()=>toast("Password reset will email you a link. Not connected yet.");
+}
+function openAuth(mode, why, intent){
+ authIntent=intent||null; setMode(mode||"log");
+ $("#authS").textContent = why || "Log in to save your progress and unlock Plus.";
+ $("#authBg").classList.add("open");
+ setTimeout(()=>{ const f = authMode==="sign" ? $("#aName") : $("#aMail"); f && f.focus(); },30);
+}
+function closeAuth(){ $("#authBg").classList.remove("open"); }
+$("#authX").onclick=closeAuth;
+$("#authBg").addEventListener("mousedown",e=>{ if(e.target.id==="authBg") closeAuth(); });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeAuth(); });
+$("#tLog").onclick=()=>setMode("log"); $("#tSign").onclick=()=>setMode("sign");
+$("#authF").addEventListener("submit",e=>{
+ e.preventDefault();
+ const name=$("#aName").value.trim(), mail=$("#aMail").value.trim(), pw=$("#aPass").value;
+ let err="";
+ if(authMode==="sign" && !name) err="Tell me your name so I can greet you.";
+ else if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) err="Check your email address.";
+ else if(authMode==="sign" && pw.length<8) err="Use at least 8 characters for the password.";
+ else if(authMode==="log" && !pw) err="Enter your password.";
+ $("#aErr").textContent=err; if(err) return;
+ const keep = acct && acct.email===mail ? acct : null;
+ acct = {name: authMode==="sign" ? name : (keep&&keep.name) || mail.split("@")[0], email: mail, plan: (keep&&keep.plan)||"free"};
+ $("#aPass").value=""; saveAcct(); renderAcct(); closeAuth(); refreshLock();
+ toast((authMode==="sign" ? "Welcome, " : "Welcome back, ")+acct.name+"!"+(authIntent?" Payments aren't connected yet. Switch plans in your account menu to preview.":""));
+ authIntent=null;
+});
+$("#loginBtn").onclick=()=>openAuth("log");
+$("#acctBtn").onclick=e=>{ e.stopPropagation(); $("#amenu").classList.toggle("open"); };
+document.addEventListener("click",e=>{ if(!e.target.closest("#acct")) $("#amenu").classList.remove("open"); });
+document.querySelectorAll("[data-plan]").forEach(b=>b.onclick=()=>{
+ if(!acct) openAuth("sign","Create a free account first, then choose your plan.",b.dataset.plan);
+ else toast("Payments aren't connected yet. Switch plans in your account menu to preview "+PLANS[b.dataset.plan]+".");
+});
+// locked sections
+let lockedFor=null;
+function gate(id){
+ const t=TABS.find(x=>x[0]===id); if(!t) return false;
+ const need=needOf(t[2]); if(need==="free") return false;
+ if(acct && rank[acct.plan]>=rank[need]) return false;
+ lockedFor=id; fillLock(t,need); return true;
+}
+function fillLock(t,need){
+ const nm = need==="fb" ? "Plus + feedback" : "Plus";
+ const what = need==="fb" ? "Brady corrects your texts and speaking by hand." : t[0]==="podcast" ? "A new podcast episode every week." : "Extra practice and challenges for every unit.";
+ let h = `<div class="ic">🔒</div><h2>${t[1].replace(/^\d+ · /,"")} is part of ${nm}</h2><p>${what} ${acct ? "You are on the "+PLANS[acct.plan]+" plan." : "Create a free account to save your progress, then choose a plan."}</p><div class="row">`;
+ if(!acct) h += `<button class="b2 fill" id="lkSign">Create free account</button><button class="b2" id="lkLog">Log in</button>`;
+ else h += `<a class="b2 fill" href="#plans">See plans</a><button class="b2" id="lkTry">Preview ${nm}</button>`;
+ $("#lockBox").innerHTML = h + `</div>`;
+ const a=$("#lkSign"); if(a) a.onclick=()=>openAuth("sign","Create a free account to continue.");
+ const b=$("#lkLog"); if(b) b.onclick=()=>openAuth("log");
+ const c=$("#lkTry"); if(c) c.onclick=()=>{ acct.plan=need; saveAcct(); renderAcct(); show(lockedFor); toast("Previewing "+PLANS[acct.plan]+"."); };
+}
+function refreshLock(){ if(!$("#p-lock").hidden && lockedFor){ show(lockedFor); } }
+renderAcct();
+
 
 // ---------- motion ----------
 (function(){
