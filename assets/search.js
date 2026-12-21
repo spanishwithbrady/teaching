@@ -121,10 +121,10 @@ function runSearch(query) {
     item.keywords.toLowerCase().includes(q)
   );
   if (matches.length === 0) {
-    results.innerHTML = '<div style="padding:12px 16px;color:#a09880;font-size:13px;">No results / 无结果</div>';
+    results.innerHTML = '<div style="padding:12px 16px;color:#b08aa3;font-size:13px;">No results / 无结果</div>';
   } else {
     results.innerHTML = matches.map(m =>
-      `<a href="${m.url}" style="display:block;padding:10px 16px;font-size:13px;color:#2e2416;text-decoration:none;border-bottom:1px solid #f0ede6;" onmouseover="this.style.background='#f7f5ef'" onmouseout="this.style.background='#ffffff'">${m.title}</a>`
+      `<a href="${m.url}" style="display:block;padding:10px 16px;font-size:13px;color:#2d0a2e;text-decoration:none;border-bottom:1px solid #f0ede6;" onmouseover="this.style.background='#ffffff'" onmouseout="this.style.background='#ffffff'">${m.title}</a>`
     ).join('');
   }
   results.style.display = 'block';

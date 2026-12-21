@@ -17,7 +17,7 @@
 <body>
 
 <header class="site-header">
-  <a class="site-logo" href="../../../">Spanish with Brady</a>
+  <a class="site-logo" href="../../../"><i class="lg">ñ</i><span class="lw">Spanish with</span><b class="hbw" role="img" aria-label="Brady"></b></a>
   <nav>
     <ul class="site-nav">
       <li><a href="../../../spanish/" class="active">Spanish</a></li>
@@ -31,12 +31,12 @@
         id="site-search"
         placeholder="Search units... / 搜索单元..."
         oninput="runSearch(this.value)"
-        onfocus="showResults(); this.style.borderColor='#6b8c42'"
-        onblur="setTimeout(hideResults,200); this.style.borderColor='#e2ddd4'"
-        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #e2ddd4;border-radius:20px;font-size:13px;background:#f7f5ef;outline:none;transition:border-color .15s;"
+        onfocus="showResults(); this.style.borderColor='#ff2d55'"
+        onblur="setTimeout(hideResults,200); this.style.borderColor='#f3c9d8'"
+        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #f3c9d8;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
       >
-      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#a09880;font-size:14px;">🔍</span>
-      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #e2ddd4;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
+      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#b08aa3;font-size:14px;">🔍</span>
+      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #f3c9d8;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
     </div>
   </nav>
 </header>
@@ -45,16 +45,16 @@
   <a href="../../../">Home</a><span>›</span><a href="../../../spanish/">Spanish</a><span>›</span><a href="../../../spanish/a1/">A1</a><span>›</span><a href="./index.html">A1.3</a><span>›</span>Quick Check C
 </nav>
 
-<section class="hero" style="background:#b8763a;">
+<section class="hero" style="background:#e07b00;">
   <h1>Quick Check C</h1>
   <p class="hero-sub">Units 15–17 · 10–15 minute oral recap</p>
 </section>
 
 <main>
   <div style="display:flex; justify-content:flex-end; padding: 8px 0 0;">
-    <div style="display:flex; gap:0; border:1px solid #e2ddd4; border-radius:6px; overflow:hidden;">
-      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#5a7a32; color:white;">EN</button>
-      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#f7f5ef; color:#7a6e60;">中文</button>
+    <div style="display:flex; gap:0; border:1px solid #f3c9d8; border-radius:6px; overflow:hidden;">
+      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#c4123a; color:white;">EN</button>
+      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#ffffff; color:#8a5b7a;">中文</button>
     </div>
   </div>
 
@@ -128,16 +128,16 @@
 function setLang(lang) {
   if (lang === 'zh') {
     document.body.classList.add('zh');
-    document.getElementById('btn-zh').style.background = '#5a7a32';
+    document.getElementById('btn-zh').style.background = '#c4123a';
     document.getElementById('btn-zh').style.color = 'white';
-    document.getElementById('btn-en').style.background = '#f7f5ef';
-    document.getElementById('btn-en').style.color = '#7a6e60';
+    document.getElementById('btn-en').style.background = '#ffffff';
+    document.getElementById('btn-en').style.color = '#8a5b7a';
   } else {
     document.body.classList.remove('zh');
-    document.getElementById('btn-en').style.background = '#5a7a32';
+    document.getElementById('btn-en').style.background = '#c4123a';
     document.getElementById('btn-en').style.color = 'white';
-    document.getElementById('btn-zh').style.background = '#f7f5ef';
-    document.getElementById('btn-zh').style.color = '#7a6e60';
+    document.getElementById('btn-zh').style.background = '#ffffff';
+    document.getElementById('btn-zh').style.color = '#8a5b7a';
   }
   localStorage.setItem('lang', lang);
 }

@@ -18,7 +18,7 @@
 
     .mini-prac {
       background: var(--green-tint);
-      border: 1px solid #c8ddb0;
+      border: 1px solid #f6b8cb;
       border-radius: 10px;
       padding: 18px 20px 20px;
       margin: 20px 0 4px;
@@ -47,7 +47,7 @@
 <body>
 
 <header class="site-header">
-  <a class="site-logo" href="../../../">Spanish with Brady</a>
+  <a class="site-logo" href="../../../"><i class="lg">ñ</i><span class="lw">Spanish with</span><b class="hbw" role="img" aria-label="Brady"></b></a>
   <nav>
     <ul class="site-nav">
       <li><a href="../../../spanish/" class="active">Spanish</a></li>
@@ -61,12 +61,12 @@
         id="site-search"
         placeholder="Search units... / 搜索单元..."
         oninput="runSearch(this.value)"
-        onfocus="showResults(); this.style.borderColor='#6b8c42'"
-        onblur="setTimeout(hideResults,200); this.style.borderColor='#e2ddd4'"
-        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #e2ddd4;border-radius:20px;font-size:13px;background:#f7f5ef;outline:none;transition:border-color .15s;"
+        onfocus="showResults(); this.style.borderColor='#ff2d55'"
+        onblur="setTimeout(hideResults,200); this.style.borderColor='#f3c9d8'"
+        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #f3c9d8;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
       >
-      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#a09880;font-size:14px;">🔍</span>
-      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #e2ddd4;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
+      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#b08aa3;font-size:14px;">🔍</span>
+      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #f3c9d8;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
     </div>
   </nav>
 </header>
@@ -77,9 +77,9 @@
 
 <main>
   <div style="display:flex; justify-content:flex-end; padding: 8px 0 0;">
-    <div style="display:flex; gap:0; border:1px solid #e2ddd4; border-radius:6px; overflow:hidden;">
-      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#5a7a32; color:white;">EN</button>
-      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#f7f5ef; color:#7a6e60;">中文</button>
+    <div style="display:flex; gap:0; border:1px solid #f3c9d8; border-radius:6px; overflow:hidden;">
+      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#c4123a; color:white;">EN</button>
+      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#ffffff; color:#8a5b7a;">中文</button>
     </div>
   </div>
 
@@ -140,17 +140,17 @@
           <h4><span class="lang-en">🟢 Mini-Practice A — TENER QUE</span><span class="lang-zh">🟢 迷你练习 A — TENER QUE</span></h4>
           <h4 style="margin-top:12px;"><span class="lang-en">Exercise 1 — Complete with the right form of TENER QUE.</span><span class="lang-zh">练习一 — 用 TENER QUE 的正确形式完成句子。</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#8B5E3C; background:none; border:1px solid #e2ddd4; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> estudiar más.</li>
-              <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> ir al médico.</li>
-              <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> llegar a tiempo.</li>
-              <li>¿Tú <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> trabajar el sábado?</li>
-              <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> terminar el proyecto.</li>
-              <li>Usted <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> descansar más.</li>
+              <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> estudiar más.</li>
+              <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> ir al médico.</li>
+              <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> llegar a tiempo.</li>
+              <li>¿Tú <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> trabajar el sábado?</li>
+              <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> terminar el proyecto.</li>
+              <li>Usted <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> descansar más.</li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#5a7a32; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>tengo que</li>
               <li>tiene que</li>
@@ -165,15 +165,15 @@
           <p class="lang-en-block">Watch the difference between <em>tener que</em> and <em>no tener que</em>.</p>
           <p class="lang-zh-block">注意 <em>tener que</em> 和 <em>no tener que</em> 的区别。</p>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#8B5E3C; background:none; border:1px solid #e2ddd4; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li><span class="lang-en">You have to call me.</span><span class="lang-zh">你必须给我打电话。</span> → <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li><span class="lang-en">You don't have to call me (it's not necessary).</span><span class="lang-zh">你不必给我打电话（不是必须的）。</span> → <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li><span class="lang-en">She has to finish today.</span><span class="lang-zh">她今天必须完成。</span> → <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li><span class="lang-en">They don't have to come early.</span><span class="lang-zh">他们不必早来。</span> → <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
+              <li><span class="lang-en">You have to call me.</span><span class="lang-zh">你必须给我打电话。</span> → <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li><span class="lang-en">You don't have to call me (it's not necessary).</span><span class="lang-zh">你不必给我打电话（不是必须的）。</span> → <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li><span class="lang-en">She has to finish today.</span><span class="lang-zh">她今天必须完成。</span> → <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li><span class="lang-en">They don't have to come early.</span><span class="lang-zh">他们不必早来。</span> → <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#5a7a32; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>Tienes que llamarme.</li>
               <li>No tienes que llamarme.</li>
@@ -203,17 +203,17 @@
           <p class="lang-en-block">Use TENER QUE (personal) or HAY QUE (general rule).</p>
           <p class="lang-zh-block">用 TENER QUE（个人义务）或 HAY QUE（一般规则）。</p>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#8B5E3C; background:none; border:1px solid #e2ddd4; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> respetar las normas. <span class="lang-en">(general rule)</span><span class="lang-zh">（一般规则）</span></li>
-              <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> llamar a mi madre hoy. <span class="lang-en">(personal)</span><span class="lang-zh">（个人义务）</span></li>
-              <li>En España <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> llevar el pasaporte. <span class="lang-en">(general rule for everyone)</span><span class="lang-zh">（对所有人的一般规则）</span></li>
-              <li>Wei <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> estudiar más el subjuntivo. <span class="lang-en">(personal)</span><span class="lang-zh">（个人义务）</span></li>
-              <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> comer bien para estar sano. <span class="lang-en">(general health advice)</span><span class="lang-zh">（一般健康建议）</span></li>
-              <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> entregar el proyecto el viernes. <span class="lang-en">(personal deadline)</span><span class="lang-zh">（个人截止日期）</span></li>
+              <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> respetar las normas. <span class="lang-en">(general rule)</span><span class="lang-zh">（一般规则）</span></li>
+              <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> llamar a mi madre hoy. <span class="lang-en">(personal)</span><span class="lang-zh">（个人义务）</span></li>
+              <li>En España <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> llevar el pasaporte. <span class="lang-en">(general rule for everyone)</span><span class="lang-zh">（对所有人的一般规则）</span></li>
+              <li>Wei <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> estudiar más el subjuntivo. <span class="lang-en">(personal)</span><span class="lang-zh">（个人义务）</span></li>
+              <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> comer bien para estar sano. <span class="lang-en">(general health advice)</span><span class="lang-zh">（一般健康建议）</span></li>
+              <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> entregar el proyecto el viernes. <span class="lang-en">(personal deadline)</span><span class="lang-zh">（个人截止日期）</span></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#5a7a32; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>Hay que</li>
               <li>tengo que</li>
@@ -228,15 +228,15 @@
           <p class="lang-en-block">A friend has these problems. What is your advice?</p>
           <p class="lang-zh-block">一个朋友有这些问题。你的建议是什么？</p>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#8B5E3C; background:none; border:1px solid #e2ddd4; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>"Estoy muy cansado." → Hay que <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>"No hablo bien español." → Hay que <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>"Siempre llego tarde." → Hay que <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>"Tengo mucho estrés." → Hay que <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
+              <li>"Estoy muy cansado." → Hay que <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>"No hablo bien español." → Hay que <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>"Siempre llego tarde." → Hay que <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>"Tengo mucho estrés." → Hay que <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#5a7a32; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;">
               <p><span class="lang-en">Suggested answers:</span><span class="lang-zh">参考答案：</span></p>
               <ol>
@@ -290,27 +290,27 @@
       <div class="panel-body">
         <h4><span class="lang-en">Exercise 1 — TENER QUE or HAY QUE?</span><span class="lang-zh">练习一 — TENER QUE 还是 HAY QUE？</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#8B5E3C; background:none; border:1px solid #e2ddd4; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> estudiar hoy. (personal)</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> llegar a tiempo siempre. (general rule)</li>
-          <li>Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> terminar tu tarea. (personal)</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> respetar las normas. (general rule)</li>
-          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> trabajar mañana. (personal)</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> comer bien para estar sano. (general rule)</li>
+          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> estudiar hoy. (personal)</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> llegar a tiempo siempre. (general rule)</li>
+          <li>Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> terminar tu tarea. (personal)</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> respetar las normas. (general rule)</li>
+          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> trabajar mañana. (personal)</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> comer bien para estar sano. (general rule)</li>
         </ol>
         </div>
 
         <h4><span class="lang-en">Exercise 2 — Complete with NECESITAR or TENER QUE</span><span class="lang-zh">练习二 — 用 NECESITAR 或 TENER QUE 填空</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#8B5E3C; background:none; border:1px solid #e2ddd4; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> descansar, estoy muy cansado. (need)</li>
-          <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> entregar el proyecto mañana. (obligation)</li>
-          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> más tiempo para terminar. (need)</li>
-          <li>Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> estudiar para el examen. (obligation)</li>
-          <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> ayuda con la tarea. (need)</li>
-          <li>Usted <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> firmar el documento. (obligation)</li>
+          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> descansar, estoy muy cansado. (need)</li>
+          <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> entregar el proyecto mañana. (obligation)</li>
+          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> más tiempo para terminar. (need)</li>
+          <li>Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> estudiar para el examen. (obligation)</li>
+          <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> ayuda con la tarea. (need)</li>
+          <li>Usted <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> firmar el documento. (obligation)</li>
         </ol>
         </div>
 
@@ -350,12 +350,12 @@
 
         <h4><span class="lang-en">Comprehension questions</span><span class="lang-zh">理解问题</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#8B5E3C; background:none; border:1px solid #e2ddd4; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>¿Qué tiene que hacer Carlos hoy? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-          <li>¿Qué necesita terminar Sara? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-          <li>¿Tiene que trabajar Sara el sábado? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-          <li>¿Qué dice Carlos sobre descansar? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
+          <li>¿Qué tiene que hacer Carlos hoy? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>¿Qué necesita terminar Sara? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>¿Tiene que trabajar Sara el sábado? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>¿Qué dice Carlos sobre descansar? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
         </ol>
         </div>
       </div>
@@ -381,12 +381,12 @@
         <p class="lang-en-block">Look at the answer. What was the question?</p>
         <p class="lang-zh-block">看答案，写出对应的问句。</p>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#8B5E3C; background:none; border:1px solid #e2ddd4; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'">→ Tengo que trabajar mañana.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'">→ Hay que practicar todos los días.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'">→ Sí, necesito más tiempo.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'">→ No, no tengo que ir a la reunión.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Tengo que trabajar mañana.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Hay que practicar todos los días.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Sí, necesito más tiempo.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ No, no tengo que ir a la reunión.</li>
         </ol>
         </div>
       </div>
@@ -451,27 +451,27 @@
         <p class="lang-en-block">Copy the exercise below into your Google Doc and fill in the blanks. Check your answers at the bottom when you are done.</p>
         <p class="lang-zh-block">将以下练习复制到你的 Google Doc 中并填空。完成后在下方核对答案。</p>
 
-        <div class="exercise-block" style="background:#f7f5ef; padding:16px; border-radius:8px; margin:12px 0; font-size:14px; line-height:2;">
-          <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#8B5E3C; background:none; border:1px solid #e2ddd4; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div class="exercise-block" style="background:#ffffff; padding:16px; border-radius:8px; margin:12px 0; font-size:14px; line-height:2;">
+          <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
           <p><strong>Part 1 — TENER QUE or HAY QUE (TENER QUE 还是 HAY QUE)</strong></p>
-          <p>1. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> estudiar hoy. (personal)</p>
-          <p>2. <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> llegar a tiempo siempre. (general)</p>
-          <p>3. Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> terminar tu tarea. (personal)</p>
-          <p>4. <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> respetar las normas. (general)</p>
-          <p>5. Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> trabajar mañana. (personal)</p>
+          <p>1. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> estudiar hoy. (personal)</p>
+          <p>2. <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> llegar a tiempo siempre. (general)</p>
+          <p>3. Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> terminar tu tarea. (personal)</p>
+          <p>4. <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> respetar las normas. (general)</p>
+          <p>5. Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> trabajar mañana. (personal)</p>
 
           <br>
           <p><strong>Part 2 — What does it mean? (这句话是什么意思？)</strong></p>
-          <p>1. "No tienes que venir." → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> (optional/forbidden)</p>
-          <p>2. "No debes fumar aquí." → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> (optional/forbidden)</p>
-          <p>3. "No tienes que estudiar si no quieres." → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> (optional/forbidden)</p>
-          <p>4. "No debes llegar tarde." → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> (optional/forbidden)</p>
-          <p>5. "No tienes que pagar." → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #e2ddd4; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> (optional/forbidden)</p>
+          <p>1. "No tienes que venir." → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (optional/forbidden)</p>
+          <p>2. "No debes fumar aquí." → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (optional/forbidden)</p>
+          <p>3. "No tienes que estudiar si no quieres." → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (optional/forbidden)</p>
+          <p>4. "No debes llegar tarde." → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (optional/forbidden)</p>
+          <p>5. "No tienes que pagar." → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (optional/forbidden)</p>
         </div>
 
         <details style="margin-top:8px;">
-          <summary style="cursor:pointer; color:#5a7a32; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
-          <div style="background:#eef4e4; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
+          <summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <div style="background:#fff4f7; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
             <p><strong>Part 1:</strong> 1. tengo que · 2. Hay que · 3. tienes que · 4. Hay que · 5. tenemos que</p>
             <p><strong>Part 2:</strong> 1. optional · 2. forbidden · 3. optional · 4. forbidden · 5. optional</p>
           </div>
@@ -497,16 +497,16 @@
 function setLang(lang) {
   if (lang === 'zh') {
     document.body.classList.add('zh');
-    document.getElementById('btn-zh').style.background = '#5a7a32';
+    document.getElementById('btn-zh').style.background = '#c4123a';
     document.getElementById('btn-zh').style.color = 'white';
-    document.getElementById('btn-en').style.background = '#f7f5ef';
-    document.getElementById('btn-en').style.color = '#7a6e60';
+    document.getElementById('btn-en').style.background = '#ffffff';
+    document.getElementById('btn-en').style.color = '#8a5b7a';
   } else {
     document.body.classList.remove('zh');
-    document.getElementById('btn-en').style.background = '#5a7a32';
+    document.getElementById('btn-en').style.background = '#c4123a';
     document.getElementById('btn-en').style.color = 'white';
-    document.getElementById('btn-zh').style.background = '#f7f5ef';
-    document.getElementById('btn-zh').style.color = '#7a6e60';
+    document.getElementById('btn-zh').style.background = '#ffffff';
+    document.getElementById('btn-zh').style.color = '#8a5b7a';
   }
   localStorage.setItem('lang', lang);
 }

@@ -36,32 +36,32 @@
     .wx-city-info { flex: 1; min-width: 0; }
     .wx-city-name {
       font-size: 1.25rem; font-weight: 800;
-      color: var(--brown, #2e2416); margin: 0 0 2px;
+      color: var(--brown, #2d0a2e); margin: 0 0 2px;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
-    .wx-city-country { font-size: .82rem; color: var(--muted, #7a6e60); font-weight: 600; }
+    .wx-city-country { font-size: .82rem; color: var(--muted, #8a5b7a); font-weight: 600; }
     .wx-data-row {
       display: flex; gap: 16px; flex-wrap: wrap;
       margin-top: 10px;
     }
     .wx-chip {
-      background: var(--green-tint, #eef4e4);
-      border: 1px solid #c8ddb0;
+      background: var(--green-tint, #fff4f7);
+      border: 1px solid #f6b8cb;
       border-radius: 8px;
       padding: 5px 12px;
       font-size: .82rem; font-weight: 700;
-      color: var(--green, #6b8c42);
+      color: var(--green, #ff2d55);
       display: flex; align-items: center; gap: 5px;
     }
 
     /* skeleton / loading */
     .wx-loading {
       text-align: center; padding: 48px 0;
-      color: var(--muted, #7a6e60); font-size: .95rem; font-weight: 600;
+      color: var(--muted, #8a5b7a); font-size: .95rem; font-weight: 600;
     }
     .wx-loading .spinner {
-      width: 28px; height: 28px; border: 3px solid var(--border, #e2ddd4);
-      border-top-color: var(--green, #6b8c42);
+      width: 28px; height: 28px; border: 3px solid var(--border, #f3c9d8);
+      border-top-color: var(--green, #ff2d55);
       border-radius: 50%; animation: wxSpin .7s linear infinite;
       margin: 0 auto 12px;
     }
@@ -78,17 +78,17 @@
     .wx-prog-wrap { margin-bottom: 14px; }
     .wx-prog-labels {
       display: flex; justify-content: space-between;
-      font-size: .72rem; font-weight: 700; color: var(--muted, #7a6e60); margin-bottom: 5px;
+      font-size: .72rem; font-weight: 700; color: var(--muted, #8a5b7a); margin-bottom: 5px;
     }
-    .wx-prog-track { height: 5px; background: var(--border, #e2ddd4); border-radius: 99px; overflow: hidden; }
+    .wx-prog-track { height: 5px; background: var(--border, #f3c9d8); border-radius: 99px; overflow: hidden; }
     .wx-prog-fill {
-      height: 100%; background: var(--green, #6b8c42); border-radius: 99px;
+      height: 100%; background: var(--green, #ff2d55); border-radius: 99px;
       transition: width .45s cubic-bezier(.4,0,.2,1); width: 0%;
     }
 
     /* question card */
     .wx-q-card {
-      background: var(--card-bg, #fff); border: 1.5px solid var(--border, #e2ddd4);
+      background: var(--card-bg, #fff); border: 1.5px solid var(--border, #f3c9d8);
       border-radius: 16px; padding: 28px 22px 24px;
       transition: opacity .18s ease, transform .18s ease;
     }
@@ -98,24 +98,24 @@
 
     .wx-q-label {
       font-size: .7rem; font-weight: 700; letter-spacing: .09em;
-      text-transform: uppercase; color: var(--muted, #7a6e60); margin: 0 0 10px;
+      text-transform: uppercase; color: var(--muted, #8a5b7a); margin: 0 0 10px;
     }
     .wx-q-text {
       font-size: 1.1rem; font-weight: 800;
-      color: var(--brown, #2e2416); margin: 0 0 20px; line-height: 1.4;
+      color: var(--brown, #2d0a2e); margin: 0 0 20px; line-height: 1.4;
     }
 
     /* multiple choice options */
     .wx-options { display: flex; flex-direction: column; gap: 9px; }
     .wx-opt {
-      background: var(--bg, #f7f5ef); border: 2px solid var(--border, #e2ddd4);
+      background: var(--bg, #ffffff); border: 2px solid var(--border, #f3c9d8);
       border-radius: 10px; padding: 12px 16px;
       font-family: inherit; font-size: .95rem; font-weight: 700;
-      color: var(--brown, #2e2416); cursor: pointer; text-align: left;
+      color: var(--brown, #2d0a2e); cursor: pointer; text-align: left;
       transition: border-color .15s, background .15s;
       display: flex; align-items: center; gap: 10px;
     }
-    .wx-opt:hover:not(:disabled) { border-color: var(--green, #6b8c42); background: var(--green-tint, #eef4e4); }
+    .wx-opt:hover:not(:disabled) { border-color: var(--green, #ff2d55); background: var(--green-tint, #fff4f7); }
     .wx-opt:disabled { cursor: default; }
     .wx-opt.selected-ok { border-color: #82c082; background: #edf7ed; color: #38763a; }
     .wx-opt.selected-bad { border-color: #d09080; background: #fdf2f1; color: #ae3020; }
@@ -123,7 +123,7 @@
     .wx-opt-key {
       display: inline-flex; align-items: center; justify-content: center;
       width: 22px; height: 22px; border-radius: 6px;
-      background: var(--border, #e2ddd4); font-size: .72rem;
+      background: var(--border, #f3c9d8); font-size: .72rem;
       font-weight: 800; flex-shrink: 0; transition: background .15s;
     }
     .wx-opt.selected-ok .wx-opt-key,
@@ -132,19 +132,19 @@
 
     /* fill blank */
     .wx-fill-wrap { display: flex; flex-direction: column; align-items: center; gap: 12px; }
-    .wx-fill-prompt { font-size: 1rem; font-weight: 700; color: var(--brown, #2e2416); text-align: center; }
+    .wx-fill-prompt { font-size: 1rem; font-weight: 700; color: var(--brown, #2d0a2e); text-align: center; }
     .wx-fill-prompt .wx-blank {
-      display: inline-block; min-width: 60px; border-bottom: 2.5px solid var(--green, #6b8c42);
+      display: inline-block; min-width: 60px; border-bottom: 2.5px solid var(--green, #ff2d55);
       color: transparent; vertical-align: bottom;
     }
     .wx-fill-input {
       font-family: inherit; font-size: 1.1rem; font-weight: 700;
-      color: var(--brown, #2e2416); background: var(--bg, #f7f5ef);
-      border: 2px solid var(--border, #e2ddd4); border-radius: 10px;
+      color: var(--brown, #2d0a2e); background: var(--bg, #ffffff);
+      border: 2px solid var(--border, #f3c9d8); border-radius: 10px;
       padding: 11px 20px; width: 160px; text-align: center; outline: none;
       transition: border-color .15s, background .15s, color .15s;
     }
-    .wx-fill-input:focus { border-color: var(--green, #6b8c42); }
+    .wx-fill-input:focus { border-color: var(--green, #ff2d55); }
     .wx-fill-input.ok { border-color: #82c082; background: #edf7ed; color: #38763a; }
     .wx-fill-input.bad { border-color: #d09080; background: #fdf2f1; color: #ae3020; }
 
@@ -153,7 +153,7 @@
     .wx-fb.show { opacity: 1; }
     .wx-fb.ok { color: #38763a; }
     .wx-fb.bad { color: #ae3020; }
-    .wx-fb-hint { text-align: center; font-size: .82rem; color: var(--muted, #7a6e60); font-weight: 600; min-height: 1.2em; margin-top: 2px; opacity: 0; transition: opacity .2s; }
+    .wx-fb-hint { text-align: center; font-size: .82rem; color: var(--muted, #8a5b7a); font-weight: 600; min-height: 1.2em; margin-top: 2px; opacity: 0; transition: opacity .2s; }
     .wx-fb-hint.show { opacity: 1; }
     .wx-fb-hint strong { color: #38763a; font-weight: 800; }
 
@@ -162,27 +162,27 @@
     .wx-action-btn {
       font-family: inherit; font-size: .95rem; font-weight: 800;
       padding: 12px 36px; border-radius: 9px; border: none;
-      cursor: pointer; background: var(--green, #6b8c42); color: #fff;
+      cursor: pointer; background: var(--green, #ff2d55); color: #fff;
       transition: opacity .15s, transform .1s;
     }
     .wx-action-btn:hover { opacity: .87; }
     .wx-action-btn:active { transform: scale(.97); }
     .wx-action-btn:disabled { opacity: .4; cursor: default; transform: none; }
-    .wx-hint { text-align: center; font-size: .72rem; color: var(--muted, #7a6e60); margin-top: 8px; }
+    .wx-hint { text-align: center; font-size: .72rem; color: var(--muted, #8a5b7a); margin-top: 8px; }
 
     /* summary */
     .wx-summary { display: none; }
     .wx-summary.show { display: block; animation: wxCardIn .3s ease forwards; }
     .wx-score-block { text-align: center; margin-bottom: 24px; }
     .wx-score-emoji { font-size: 2.4rem; display: block; margin-bottom: 6px; }
-    .wx-score-big { font-size: 3.6rem; font-weight: 800; color: var(--green, #6b8c42); line-height: 1; display: block; }
-    .wx-score-big.perfect { color: var(--warm-brown, #8B5E3C); }
-    .wx-score-denom { font-size: 1rem; color: var(--muted, #7a6e60); font-weight: 600; margin-top: 2px; }
-    .wx-score-verdict { font-size: 1rem; font-weight: 700; margin-top: 10px; color: var(--brown, #2e2416); }
-    .wx-review-label { font-size: .7rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--muted, #7a6e60); margin: 0 0 9px; }
+    .wx-score-big { font-size: 3.6rem; font-weight: 800; color: var(--green, #ff2d55); line-height: 1; display: block; }
+    .wx-score-big.perfect { color: var(--warm-brown, #b3125b); }
+    .wx-score-denom { font-size: 1rem; color: var(--muted, #8a5b7a); font-weight: 600; margin-top: 2px; }
+    .wx-score-verdict { font-size: 1rem; font-weight: 700; margin-top: 10px; color: var(--brown, #2d0a2e); }
+    .wx-review-label { font-size: .7rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--muted, #8a5b7a); margin: 0 0 9px; }
     .wx-review-list { display: flex; flex-direction: column; gap: 6px; margin-bottom: 20px; }
     .wx-rev-item {
-      background: var(--card-bg, #fff); border: 1.5px solid var(--border, #e2ddd4);
+      background: var(--card-bg, #fff); border: 1.5px solid var(--border, #f3c9d8);
       border-radius: 10px; padding: 10px 14px;
       display: grid; grid-template-columns: auto 1fr;
       align-items: start; gap: 10px; font-size: .86rem;
@@ -198,23 +198,23 @@
     .wx-new-btn {
       font-family: inherit; font-size: .9rem; font-weight: 800;
       padding: 11px 26px; border-radius: 9px;
-      background: var(--green, #6b8c42); color: #fff;
+      background: var(--green, #ff2d55); color: #fff;
       border: none; cursor: pointer; transition: opacity .15s;
     }
     .wx-new-btn:hover { opacity: .87; }
     .wx-retry-btn {
       font-family: inherit; font-size: .9rem; font-weight: 700;
       padding: 11px 26px; border-radius: 9px;
-      background: var(--card-bg, #fff); border: 1.5px solid var(--border, #e2ddd4);
-      color: var(--brown, #2e2416); cursor: pointer; transition: background .15s;
+      background: var(--card-bg, #fff); border: 1.5px solid var(--border, #f3c9d8);
+      color: var(--brown, #2d0a2e); cursor: pointer; transition: background .15s;
     }
-    .wx-retry-btn:hover { background: var(--bg, #f7f5ef); }
+    .wx-retry-btn:hover { background: var(--bg, #ffffff); }
   </style>
 </head>
 <body>
 
 <header class="site-header">
-  <a class="site-logo" href="../../../">Spanish with Brady</a>
+  <a class="site-logo" href="../../../"><i class="lg">ñ</i><span class="lw">Spanish with</span><b class="hbw" role="img" aria-label="Brady"></b></a>
   <nav>
     <ul class="site-nav">
       <li><a href="../../../spanish/" class="active">Spanish</a></li>
@@ -224,14 +224,14 @@
     </ul>
     <div style="position:relative;">
       <input type="text" placeholder="Search... / 搜索..." id="search-input"
-        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #e2ddd4;border-radius:20px;font-size:13px;background:#f7f5ef;outline:none;transition:border-color .15s;"
-        onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'">
-      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#a09880;font-size:14px;">🔍</span>
-      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #e2ddd4;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
+        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #f3c9d8;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
+        onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">
+      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#b08aa3;font-size:14px;">🔍</span>
+      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #f3c9d8;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
     </div>
-    <div style="display:flex;gap:0;border:1px solid #e2ddd4;border-radius:6px;overflow:hidden;">
-      <button id="btn-en" onclick="setLang('en')" style="padding:5px 12px;border:none;cursor:pointer;font-size:13px;background:#5a7a32;color:white;font-weight:600;">EN</button>
-      <button id="btn-zh" onclick="setLang('zh')" style="padding:5px 12px;border:none;cursor:pointer;font-size:13px;background:#f7f5ef;color:#7a6e60;font-weight:600;">中文</button>
+    <div style="display:flex;gap:0;border:1px solid #f3c9d8;border-radius:6px;overflow:hidden;">
+      <button id="btn-en" onclick="setLang('en')" style="padding:5px 12px;border:none;cursor:pointer;font-size:13px;background:#c4123a;color:white;font-weight:600;">EN</button>
+      <button id="btn-zh" onclick="setLang('zh')" style="padding:5px 12px;border:none;cursor:pointer;font-size:13px;background:#ffffff;color:#8a5b7a;font-weight:600;">中文</button>
     </div>
   </nav>
 </header>
@@ -269,16 +269,16 @@
 function setLang(lang) {
   if (lang === 'zh') {
     document.body.classList.add('zh');
-    document.getElementById('btn-zh').style.background = '#5a7a32';
+    document.getElementById('btn-zh').style.background = '#c4123a';
     document.getElementById('btn-zh').style.color = 'white';
-    document.getElementById('btn-en').style.background = '#f7f5ef';
-    document.getElementById('btn-en').style.color = '#7a6e60';
+    document.getElementById('btn-en').style.background = '#ffffff';
+    document.getElementById('btn-en').style.color = '#8a5b7a';
   } else {
     document.body.classList.remove('zh');
-    document.getElementById('btn-en').style.background = '#5a7a32';
+    document.getElementById('btn-en').style.background = '#c4123a';
     document.getElementById('btn-en').style.color = 'white';
-    document.getElementById('btn-zh').style.background = '#f7f5ef';
-    document.getElementById('btn-zh').style.color = '#7a6e60';
+    document.getElementById('btn-zh').style.background = '#ffffff';
+    document.getElementById('btn-zh').style.color = '#8a5b7a';
   }
   localStorage.setItem('lang', lang);
 }
@@ -412,7 +412,7 @@ if (saved === 'zh') setLang('zh');
       city = cityObj;
       buildExercise();
     } catch(e) {
-      app.innerHTML = `<div class="wx-error">⚠️ Could not load weather data. Please check your internet connection and try again.<br><br><button onclick="wxPickCity()" style="font-family:inherit;font-size:.9rem;font-weight:700;padding:9px 22px;border-radius:8px;background:var(--green,#6b8c42);color:#fff;border:none;cursor:pointer;">Try again</button></div>`;
+      app.innerHTML = `<div class="wx-error">⚠️ Could not load weather data. Please check your internet connection and try again.<br><br><button onclick="wxPickCity()" style="font-family:inherit;font-size:.9rem;font-weight:700;padding:9px 22px;border-radius:8px;background:var(--green,#ff2d55);color:#fff;border:none;cursor:pointer;">Try again</button></div>`;
     }
   }
 
@@ -597,8 +597,8 @@ if (saved === 'zh') setLang('zh');
     document.querySelectorAll('.wx-opt').forEach((el, idx) => {
       el.classList.toggle('selected-ok', false);
       el.classList.toggle('selected-bad', false);
-      el.style.borderColor = idx === i ? 'var(--green,#6b8c42)' : '';
-      el.style.background = idx === i ? 'var(--green-tint,#eef4e4)' : '';
+      el.style.borderColor = idx === i ? 'var(--green,#ff2d55)' : '';
+      el.style.background = idx === i ? 'var(--green-tint,#fff4f7)' : '';
     });
     document.getElementById('wxActionBtn').disabled = false;
   }

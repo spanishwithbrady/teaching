@@ -6,9 +6,9 @@
   <title>Weekly Schedule Builder · Spanish with Brady</title>
 
   <style>
-    :root{--bg:#f7f5ef;--green:#6b8c42;--brown:#2e2416;--card:#ffffff;
-      --border:#e2ddd4;--muted:#7a6e60;--warm:#8B5E3C;--radius:12px;
-      --gtint:#eef4e4;--wtint:#f5ede0;}
+    :root{--bg:#ffffff;--green:#ff2d55;--brown:#2d0a2e;--card:#ffffff;
+      --border:#f3c9d8;--muted:#8a5b7a;--warm:#b3125b;--radius:12px;
+      --gtint:#fff4f7;--wtint:#ffe9f0;}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);
       color:var(--brown);display:flex;flex-direction:column;min-height:100vh;}
@@ -38,7 +38,7 @@
       padding:.6rem 1.4rem;border-radius:8px;font-size:.85rem;font-weight:600;cursor:pointer;}
     .btn-sec:hover{background:var(--gtint);}
     .display{background:var(--bg);border-radius:10px;padding:16px;text-align:center;margin-bottom:14px;}
-    .ans-box{background:var(--gtint);border:1px solid #c8ddb0;border-radius:8px;
+    .ans-box{background:var(--gtint);border:1px solid #f6b8cb;border-radius:8px;
       padding:12px 14px;margin-top:12px;display:none;font-size:.9rem;line-height:1.6;}
     .note{background:var(--wtint);border-left:3px solid var(--warm);
       border-radius:0 8px 8px 0;padding:10px 14px;margin-top:12px;
@@ -100,23 +100,23 @@
         </button>
       </div>
     </div>
-    <div style="margin-top:24px;border-top:1px solid #e2ddd4;padding-top:20px;">
-      <h4 style="color:#8B5E3C;font-size:13px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;margin-bottom:12px;">
+    <div style="margin-top:24px;border-top:1px solid #f3c9d8;padding-top:20px;">
+      <h4 style="color:#b3125b;font-size:13px;font-weight:500;letter-spacing:.05em;text-transform:uppercase;margin-bottom:12px;">
         <span class="lang-en">Write your full routine</span>
         <span class="lang-zh">写出你完整的日程描述</span>
       </h4>
-      <p style="font-size:13px;color:#7a6e60;margin-bottom:12px;">
+      <p style="font-size:13px;color:#8a5b7a;margin-bottom:12px;">
         <span class="lang-en">Write full sentences using frequency adverbs and time expressions. Example: "Los lunes a las 9 de la mañana me levanto y desayuno en casa. Normalmente trabajo de 10 a 6..."</span>
         <span class="lang-zh">用频率副词和时间表达写完整的句子。例如："Los lunes a las 9 de la mañana me levanto y desayuno en casa. Normalmente trabajo de 10 a 6..."</span>
       </p>
       <textarea id="routine-text" placeholder="Los lunes a las ___ de la mañana yo..."
-        style="width:100%;min-height:160px;border:1px solid #e2ddd4;border-radius:8px;padding:12px;font-size:14px;font-family:inherit;color:#2e2416;background:#ffffff;resize:vertical;line-height:1.6;"
-        onfocus="this.style.borderColor='#6b8c42'"
-        onblur="this.style.borderColor='#e2ddd4'"
+        style="width:100%;min-height:160px;border:1px solid #f3c9d8;border-radius:8px;padding:12px;font-size:14px;font-family:inherit;color:#2d0a2e;background:#ffffff;resize:vertical;line-height:1.6;"
+        onfocus="this.style.borderColor='#ff2d55'"
+        onblur="this.style.borderColor='#f3c9d8'"
       ></textarea>
       <div style="text-align:right;margin-top:8px;">
         <button onclick="document.getElementById('routine-text').value=''"
-          style="font-size:12px;color:#8B5E3C;background:none;border:1px solid #e2ddd4;border-radius:4px;padding:3px 10px;cursor:pointer;">
+          style="font-size:12px;color:#b3125b;background:none;border:1px solid #f3c9d8;border-radius:4px;padding:3px 10px;cursor:pointer;">
           Clear / 清空
         </button>
       </div>

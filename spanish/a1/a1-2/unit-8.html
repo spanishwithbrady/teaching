@@ -80,12 +80,12 @@
     /* ── resource callout ── */
     .resource-now {
       display: flex; align-items: center; gap: 12px;
-      background: var(--green-tint); border: 1px solid #c8ddb0;
+      background: var(--green-tint); border: 1px solid #f6b8cb;
       border-radius: 10px; padding: 12px 16px; margin: 14px 0;
       text-decoration: none; color: inherit;
       transition: border-color .15s, box-shadow .15s;
     }
-    .resource-now:hover { border-color: var(--green); box-shadow: 0 2px 8px rgba(107,140,66,.15); }
+    .resource-now:hover { border-color: var(--green); box-shadow: 0 2px 8px rgba(255,45,85,.15); }
     .resource-now .rn-tag {
       flex-shrink: 0; background: var(--green); color: #fff;
       font-size: .68rem; font-weight: 700; padding: 3px 9px;
@@ -111,7 +111,7 @@
 
     /* ── exercises ── */
     .mini-prac {
-      background: var(--green-tint); border: 1px solid #c8ddb0;
+      background: var(--green-tint); border: 1px solid #f6b8cb;
       border-radius: 10px; padding: 18px 20px 20px; margin: 16px 0;
     }
     .mini-prac h4 { margin-top: 0; }
@@ -128,8 +128,8 @@
     }
     /* ── TENER drill ── */
     :root { --ser-card:#ffffff; --ser-correct:#38763a; --ser-wrong:#ae3020; }
-    @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ser-card:#26211a;--ser-correct:#5ca85c;--ser-wrong:#d05848;}}
-    :root[data-theme="dark"]{--ser-card:#26211a;--ser-correct:#5ca85c;--ser-wrong:#d05848;}
+    @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ser-card:#2d0a2e;--ser-correct:#5ca85c;--ser-wrong:#d05848;}}
+    :root[data-theme="dark"]{--ser-card:#2d0a2e;--ser-correct:#5ca85c;--ser-wrong:#d05848;}
     .ser-drill { margin-top:16px; }
     .ser-drill .sd-prog { height:5px;background:var(--border);border-radius:99px;overflow:hidden;margin-bottom:14px; }
     .ser-drill .sd-prog-fill { height:100%;background:var(--green);border-radius:99px;transition:width .4s ease;width:0%; }
@@ -141,7 +141,7 @@
     .ser-drill .sd-btns { display:flex;justify-content:center;gap:10px;margin-top:12px; }
     .ser-drill .sd-btn { padding:9px 24px;border:none;border-radius:8px;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit; }
     .ser-drill .sd-check { background:var(--green);color:#fff; }
-    .ser-drill .sd-next { background:var(--warm-brown,#8B5E3C);color:#fff; }
+    .ser-drill .sd-next { background:var(--warm-brown,#b3125b);color:#fff; }
     .ser-drill .sd-summary { text-align:center;padding:28px 20px; }
     .ser-drill .sd-sum-score { font-size:2rem;font-weight:700;color:var(--green);margin-bottom:16px; }
     .ser-drill .sd-retry { background:var(--green);color:#fff;padding:10px 28px;border:none;border-radius:8px;font-size:.95rem;font-weight:600;cursor:pointer;font-family:inherit; }
@@ -150,7 +150,7 @@
 <body>
 
 <header class="site-header">
-  <a class="site-logo" href="../../../">Spanish with Brady</a>
+  <a class="site-logo" href="../../../"><i class="lg">ñ</i><span class="lw">Spanish with</span><b class="hbw" role="img" aria-label="Brady"></b></a>
   <nav>
     <ul class="site-nav">
       <li><a href="../../../spanish/" class="active">Spanish</a></li>
@@ -161,11 +161,11 @@
     <div style="position:relative;">
       <input type="text" id="site-search" placeholder="Search units... / 搜索单元..."
         oninput="runSearch(this.value)"
-        onfocus="showResults(); this.style.borderColor='#6b8c42'"
-        onblur="setTimeout(hideResults,200); this.style.borderColor='#e2ddd4'"
-        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #e2ddd4;border-radius:20px;font-size:13px;background:#f7f5ef;outline:none;transition:border-color .15s;">
-      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#a09880;font-size:14px;">🔍</span>
-      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#fff;border:1px solid #e2ddd4;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
+        onfocus="showResults(); this.style.borderColor='#ff2d55'"
+        onblur="setTimeout(hideResults,200); this.style.borderColor='#f3c9d8'"
+        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #f3c9d8;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;">
+      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#b08aa3;font-size:14px;">🔍</span>
+      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#fff;border:1px solid #f3c9d8;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
     </div>
   </nav>
 </header>
@@ -176,9 +176,9 @@
 
 <main>
   <div style="display:flex;justify-content:flex-end;padding:8px 0 0;">
-    <div style="display:flex;gap:0;border:1px solid #e2ddd4;border-radius:6px;overflow:hidden;">
-      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px;font-size:13px;font-weight:500;border:none;cursor:pointer;background:#5a7a32;color:white;">EN</button>
-      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px;font-size:13px;font-weight:500;border:none;cursor:pointer;background:#f7f5ef;color:#7a6e60;">中文</button>
+    <div style="display:flex;gap:0;border:1px solid #f3c9d8;border-radius:6px;overflow:hidden;">
+      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px;font-size:13px;font-weight:500;border:none;cursor:pointer;background:#c4123a;color:white;">EN</button>
+      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px;font-size:13px;font-weight:500;border:none;cursor:pointer;background:#ffffff;color:#8a5b7a;">中文</button>
     </div>
   </div>
 
@@ -587,17 +587,17 @@
           <p class="lang-en-block">Complete with ESTAR + the correct adjective.</p>
           <p class="lang-zh-block">用 ESTAR + 正确的形容词完成句子。</p>
           <div class="exercise-block">
-            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#8B5E3C;background:none;border:1px solid #e2ddd4;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#b3125b;background:none;border:1px solid #f3c9d8;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Ana hasn't slept in 2 days. Ana <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>Wei has an exam tomorrow. Wei <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>Carlos just got good news. Carlos <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>Sara argued with her friend. Sara <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>Ming has too much work. Ming <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>Pablo is on a boat in rough seas. Pablo <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
+              <li>Ana hasn't slept in 2 days. Ana <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Wei has an exam tomorrow. Wei <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Carlos just got good news. Carlos <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Sara argued with her friend. Sara <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Ming has too much work. Ming <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Pablo is on a boat in rough seas. Pablo <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
             </ol>
           </div>
-          <details><summary style="cursor:pointer;color:#5a7a32;font-weight:500;font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><summary style="cursor:pointer;color:#c4123a;font-weight:500;font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>está muy agotada</li><li>está nervioso</li><li>está muy contento</li>
               <li>está enfadada</li><li>está estresado</li><li>está mareado</li>
@@ -609,17 +609,17 @@
         <div class="mini-prac">
           <h4><span class="lang-en">Exercise B — ESTAR or TENER?</span><span class="lang-zh">练习 B — ESTAR 还是 TENER？</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#8B5E3C;background:none;border:1px solid #e2ddd4;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#b3125b;background:none;border:1px solid #f3c9d8;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Yo <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> cansado.</li>
-              <li>Ella <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> hambre.</li>
-              <li>Nosotros <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> frío.</li>
-              <li>Tú <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> contento.</li>
-              <li>Ellos <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> sueño.</li>
-              <li>Usted <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> estresado.</li>
+              <li>Yo <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> cansado.</li>
+              <li>Ella <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> hambre.</li>
+              <li>Nosotros <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> frío.</li>
+              <li>Tú <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> contento.</li>
+              <li>Ellos <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> sueño.</li>
+              <li>Usted <input type="text" class="ex-input" placeholder="…" style="width:140px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> estresado.</li>
             </ol>
           </div>
-          <details><summary style="cursor:pointer;color:#5a7a32;font-weight:500;font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><summary style="cursor:pointer;color:#c4123a;font-weight:500;font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol><li>estoy</li><li>tiene</li><li>tenemos</li><li>estás</li><li>tienen</li><li>está</li></ol></div>
           </details>
         </div>
@@ -628,17 +628,17 @@
         <div class="mini-prac">
           <h4><span class="lang-en">Exercise C — SER or ESTAR? (doble significado)</span><span class="lang-zh">练习 C — SER 还是 ESTAR？（双重含义）</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#8B5E3C;background:none;border:1px solid #e2ddd4;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#b3125b;background:none;border:1px solid #f3c9d8;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Esta película <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> muy aburrida. <span style="color:var(--muted);font-size:.8rem;">(boring)</span></li>
-              <li>Yo <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> aburrido en clase hoy. <span style="color:var(--muted);font-size:.8rem;">(bored)</span></li>
-              <li>Wei <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> muy listo, siempre saca buenas notas. <span style="color:var(--muted);font-size:.8rem;">(clever)</span></li>
-              <li>¿<input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> listo para salir? <span style="color:var(--muted);font-size:.8rem;">(ready)</span></li>
-              <li>Esta sopa <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> riquísima. <span style="color:var(--muted);font-size:.8rem;">(tastes delicious)</span></li>
-              <li>Mi tío <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> muy rico, tiene tres casas. <span style="color:var(--muted);font-size:.8rem;">(wealthy)</span></li>
+              <li>Esta película <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> muy aburrida. <span style="color:var(--muted);font-size:.8rem;">(boring)</span></li>
+              <li>Yo <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> aburrido en clase hoy. <span style="color:var(--muted);font-size:.8rem;">(bored)</span></li>
+              <li>Wei <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> muy listo, siempre saca buenas notas. <span style="color:var(--muted);font-size:.8rem;">(clever)</span></li>
+              <li>¿<input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> listo para salir? <span style="color:var(--muted);font-size:.8rem;">(ready)</span></li>
+              <li>Esta sopa <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> riquísima. <span style="color:var(--muted);font-size:.8rem;">(tastes delicious)</span></li>
+              <li>Mi tío <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> muy rico, tiene tres casas. <span style="color:var(--muted);font-size:.8rem;">(wealthy)</span></li>
             </ol>
           </div>
-          <details><summary style="cursor:pointer;color:#5a7a32;font-weight:500;font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><summary style="cursor:pointer;color:#c4123a;font-weight:500;font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol><li>es</li><li>estoy</li><li>es</li><li>Estás</li><li>está</li><li>es</li></ol></div>
           </details>
         </div>
@@ -647,16 +647,16 @@
         <div class="mini-prac">
           <h4><span class="lang-en">Exercise D — Find the error</span><span class="lang-zh">练习 D — 找出错误</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#8B5E3C;background:none;border:1px solid #e2ddd4;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#b3125b;background:none;border:1px solid #f3c9d8;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Tengo cansado. → <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>Estoy hambre. → <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>Soy mareado hoy. → <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>Estoy caliente porque hace mucho sol. → <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>Ella tiene triste. → <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
+              <li>Tengo cansado. → <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Estoy hambre. → <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Soy mareado hoy. → <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Estoy caliente porque hace mucho sol. → <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Ella tiene triste. → <input type="text" class="ex-input" placeholder="…" style="width:220px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
             </ol>
           </div>
-          <details><summary style="cursor:pointer;color:#5a7a32;font-weight:500;font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><summary style="cursor:pointer;color:#c4123a;font-weight:500;font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>Estoy cansado.</li><li>Tengo hambre.</li><li>Estoy mareado hoy.</li>
               <li>Tengo calor porque hace mucho sol.</li><li>Ella está triste.</li>
@@ -713,12 +713,12 @@
         <div class="mini-prac" style="margin-top:16px;">
           <h4><span class="lang-en">Comprehension</span><span class="lang-zh">理解问题</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#8B5E3C;background:none;border:1px solid #e2ddd4;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#b3125b;background:none;border:1px solid #f3c9d8;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>¿Cómo está Sara? <input type="text" class="ex-input" placeholder="…" style="width:200px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>¿Qué le duele a Sara? <input type="text" class="ex-input" placeholder="…" style="width:200px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>¿Tiene hambre Sara? <input type="text" class="ex-input" placeholder="…" style="width:200px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
-              <li>¿Está lista Sara para el examen? <input type="text" class="ex-input" placeholder="…" style="width:200px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"></li>
+              <li>¿Cómo está Sara? <input type="text" class="ex-input" placeholder="…" style="width:200px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>¿Qué le duele a Sara? <input type="text" class="ex-input" placeholder="…" style="width:200px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>¿Tiene hambre Sara? <input type="text" class="ex-input" placeholder="…" style="width:200px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>¿Está lista Sara para el examen? <input type="text" class="ex-input" placeholder="…" style="width:200px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
             </ol>
           </div>
         </div>
@@ -749,12 +749,12 @@
         <div class="mini-prac" style="margin-top:16px;">
           <h4><span class="lang-en">Ask the question — look at the answer</span><span class="lang-zh">写出问句——根据答案判断</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#8B5E3C;background:none;border:1px solid #e2ddd4;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#b3125b;background:none;border:1px solid #f3c9d8;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li><input type="text" class="ex-input" placeholder="…" style="width:260px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> → Estoy estresado por el trabajo.</li>
-              <li><input type="text" class="ex-input" placeholder="…" style="width:260px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> → Sí, tengo mucho frío.</li>
-              <li><input type="text" class="ex-input" placeholder="…" style="width:260px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> → Tengo miedo a los payasos.</li>
-              <li><input type="text" class="ex-input" placeholder="…" style="width:260px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> → Estoy contenta, gracias.</li>
+              <li><input type="text" class="ex-input" placeholder="…" style="width:260px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> → Estoy estresado por el trabajo.</li>
+              <li><input type="text" class="ex-input" placeholder="…" style="width:260px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> → Sí, tengo mucho frío.</li>
+              <li><input type="text" class="ex-input" placeholder="…" style="width:260px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> → Tengo miedo a los payasos.</li>
+              <li><input type="text" class="ex-input" placeholder="…" style="width:260px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> → Estoy contenta, gracias.</li>
             </ol>
           </div>
         </div>
@@ -931,25 +931,25 @@
         <p class="lang-en-block">Copy into your Google Doc and complete.</p>
         <p class="lang-zh-block">复制到 Google Doc 并完成。</p>
 
-        <div class="exercise-block" style="background:#f7f5ef;padding:16px;border-radius:8px;margin:12px 0;font-size:14px;line-height:2.2;">
-          <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#8B5E3C;background:none;border:1px solid #e2ddd4;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
+        <div class="exercise-block" style="background:#ffffff;padding:16px;border-radius:8px;margin:12px 0;font-size:14px;line-height:2.2;">
+          <div style="text-align:right;margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(i=>i.value='')" style="font-size:12px;color:#b3125b;background:none;border:1px solid #f3c9d8;border-radius:4px;padding:3px 10px;cursor:pointer;">Clear / 清空</button></div>
           <p><strong>Part 1 — ESTAR or TENER?</strong></p>
-          <p>1. Yo <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> cansado.</p>
-          <p>2. Ella <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> hambre.</p>
-          <p>3. Nosotros <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> frío.</p>
-          <p>4. Tú <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> nervioso.</p>
-          <p>5. Ellos <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> sueño.</p>
+          <p>1. Yo <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> cansado.</p>
+          <p>2. Ella <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> hambre.</p>
+          <p>3. Nosotros <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> frío.</p>
+          <p>4. Tú <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> nervioso.</p>
+          <p>5. Ellos <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> sueño.</p>
           <p style="margin-top:8px;"><strong>Part 2 — Doble significado</strong></p>
-          <p>1. Esta clase <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> aburrida. (boring)</p>
-          <p>2. Yo <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> aburrido hoy. (bored)</p>
-          <p>3. ¿<input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> listo? (ready)</p>
-          <p>4. Mi abuelo <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> muy listo. (clever)</p>
-          <p>5. Esta comida <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #e2ddd4;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#6b8c42'" onblur="this.style.borderColor='#e2ddd4'"> riquísima. (delicious)</p>
+          <p>1. Esta clase <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> aburrida. (boring)</p>
+          <p>2. Yo <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> aburrido hoy. (bored)</p>
+          <p>3. ¿<input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> listo? (ready)</p>
+          <p>4. Mi abuelo <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> muy listo. (clever)</p>
+          <p>5. Esta comida <input type="text" class="ex-input" placeholder="…" style="width:130px;border:1px solid #f3c9d8;border-radius:6px;padding:4px 10px;font-size:14px;background:#fff;margin:0 6px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> riquísima. (delicious)</p>
         </div>
 
         <details style="margin-top:8px;">
-          <summary style="cursor:pointer;color:#5a7a32;font-weight:500;font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
-          <div style="background:#eef4e4;padding:12px;border-radius:8px;margin-top:8px;font-size:13px;line-height:2;">
+          <summary style="cursor:pointer;color:#c4123a;font-weight:500;font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <div style="background:#fff4f7;padding:12px;border-radius:8px;margin-top:8px;font-size:13px;line-height:2;">
             <p><strong>Part 1:</strong> 1. estoy · 2. tiene · 3. tenemos · 4. estás · 5. tienen</p>
             <p><strong>Part 2:</strong> 1. es · 2. estoy · 3. Estás · 4. es · 5. está</p>
           </div>
@@ -976,16 +976,16 @@
 function setLang(lang) {
   if (lang === 'zh') {
     document.body.classList.add('zh');
-    document.getElementById('btn-zh').style.background = '#5a7a32';
+    document.getElementById('btn-zh').style.background = '#c4123a';
     document.getElementById('btn-zh').style.color = 'white';
-    document.getElementById('btn-en').style.background = '#f7f5ef';
-    document.getElementById('btn-en').style.color = '#7a6e60';
+    document.getElementById('btn-en').style.background = '#ffffff';
+    document.getElementById('btn-en').style.color = '#8a5b7a';
   } else {
     document.body.classList.remove('zh');
-    document.getElementById('btn-en').style.background = '#5a7a32';
+    document.getElementById('btn-en').style.background = '#c4123a';
     document.getElementById('btn-en').style.color = 'white';
-    document.getElementById('btn-zh').style.background = '#f7f5ef';
-    document.getElementById('btn-zh').style.color = '#7a6e60';
+    document.getElementById('btn-zh').style.background = '#ffffff';
+    document.getElementById('btn-zh').style.color = '#8a5b7a';
   }
   localStorage.setItem('lang', lang);
 }
