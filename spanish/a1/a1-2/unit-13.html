@@ -18,7 +18,7 @@
 
     .mini-prac {
       background: var(--green-tint);
-      border: 1px solid #f6b8cb;
+      border: 1px solid #a9d9e5;
       border-radius: 10px;
       padding: 18px 20px 20px;
       margin: 20px 0 4px;
@@ -56,7 +56,7 @@
     .ser-drill .sd-btns { display:flex;justify-content:center;gap:10px;margin-top:12px; }
     .ser-drill .sd-btn { padding:9px 24px;border:none;border-radius:8px;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit; }
     .ser-drill .sd-check { background:var(--green);color:#fff; }
-    .ser-drill .sd-next { background:var(--warm-brown,#b3125b);color:#fff; }
+    .ser-drill .sd-next { background:var(--warm-brown,#0f6583);color:#fff; }
     .ser-drill .sd-summary { text-align:center;padding:28px 20px; }
     .ser-drill .sd-sum-score { font-size:2rem;font-weight:700;color:var(--green);margin-bottom:16px; }
     .ser-drill .sd-retry { background:var(--green);color:#fff;padding:10px 28px;border:none;border-radius:8px;font-size:.95rem;font-weight:600;cursor:pointer;font-family:inherit; }
@@ -79,12 +79,12 @@
         id="site-search"
         placeholder="Search units... / 搜索单元..."
         oninput="runSearch(this.value)"
-        onfocus="showResults(); this.style.borderColor='#ff2d55'"
-        onblur="setTimeout(hideResults,200); this.style.borderColor='#f3c9d8'"
-        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #f3c9d8;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
+        onfocus="showResults(); this.style.borderColor='#0f6f8e'"
+        onblur="setTimeout(hideResults,200); this.style.borderColor='#bfe3eb'"
+        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #bfe3eb;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
       >
-      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#b08aa3;font-size:14px;">🔍</span>
-      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #f3c9d8;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
+      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#7597a6;font-size:14px;">🔍</span>
+      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #bfe3eb;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
     </div>
   </nav>
 </header>
@@ -95,9 +95,9 @@
 
 <main>
   <div style="display:flex; justify-content:flex-end; padding: 8px 0 0;">
-    <div style="display:flex; gap:0; border:1px solid #f3c9d8; border-radius:6px; overflow:hidden;">
-      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#c4123a; color:white;">EN</button>
-      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#ffffff; color:#8a5b7a;">中文</button>
+    <div style="display:flex; gap:0; border:1px solid #bfe3eb; border-radius:6px; overflow:hidden;">
+      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#0b5670; color:white;">EN</button>
+      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#ffffff; color:#47697a;">中文</button>
     </div>
   </div>
 
@@ -161,17 +161,17 @@
           <p class="lang-en-block">Is this a primer plato, plato principal, or postre?</p>
           <p class="lang-zh-block">这是前菜、主菜还是甜点？</p>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>gazpacho → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>paella → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>flan → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>ensalada → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>filete de ternera → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>helado → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>gazpacho → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>paella → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>flan → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>ensalada → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>filete de ternera → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>helado → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>primer plato</li>
               <li>plato principal</li>
@@ -184,16 +184,16 @@
 
           <h4 style="margin-top:16px;"><span class="lang-en">Exercise 2 — Drink or food?</span><span class="lang-zh">练习二 — 饮品还是食物？</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>agua → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>tortilla española → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>cerveza → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>paella → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>zumo de naranja → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>agua → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>tortilla española → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>cerveza → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>paella → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>zumo de naranja → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>bebida</li>
               <li>comida</li>
@@ -232,16 +232,16 @@
           <h4><span class="lang-en">🟢 Mini-Practice B — Restaurant phrases</span><span class="lang-zh">🟢 迷你练习 B — 餐厅用语</span></h4>
           <h4 style="margin-top:12px;"><span class="lang-en">Exercise 1 — Complete the restaurant conversation.</span><span class="lang-zh">练习一 — 完成餐厅对话。</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Waiter: Buenas tardes. ¿Qué <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> usted? <span class="lang-en">(PEDIR)</span></li>
-              <li>Customer: <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> la carta, por favor. <span class="lang-en">(PODER — polite request)</span></li>
-              <li>Waiter: Aquí tiene. ¿Ya sabe qué <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">? <span class="lang-en">(QUERER)</span></li>
-              <li>Customer: Sí. <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> una paella y de beber, <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> una cerveza. <span class="lang-en">(QUISIERA × 2)</span></li>
-              <li>Waiter: ¿Y de postre? — Customer: No, gracias. <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> la cuenta, por favor. <span class="lang-en">(PODER — polite)</span></li>
+              <li>Waiter: Buenas tardes. ¿Qué <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> usted? <span class="lang-en">(PEDIR)</span></li>
+              <li>Customer: <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> la carta, por favor. <span class="lang-en">(PODER — polite request)</span></li>
+              <li>Waiter: Aquí tiene. ¿Ya sabe qué <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">? <span class="lang-en">(QUERER)</span></li>
+              <li>Customer: Sí. <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> una paella y de beber, <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> una cerveza. <span class="lang-en">(QUISIERA × 2)</span></li>
+              <li>Waiter: ¿Y de postre? — Customer: No, gracias. <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> la cuenta, por favor. <span class="lang-en">(PODER — polite)</span></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>va a pedir</li>
               <li>¿Puede traerme</li>
@@ -253,15 +253,15 @@
 
           <h4 style="margin-top:16px;"><span class="lang-en">Exercise 2 — Rewrite more politely.</span><span class="lang-zh">练习二 — 改写得更礼貌。</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Quiero agua. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>Dame la carta. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>La cuenta. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>Quiero paella. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Quiero agua. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>Dame la carta. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>La cuenta. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>Quiero paella. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>Quisiera agua, por favor.</li>
               <li>¿Me puede traer la carta, por favor?</li>
@@ -331,39 +331,39 @@
       <div class="panel-body">
         <h4><span class="lang-en">Exercise 1 — QUERER, PODER or PEDIR?</span><span class="lang-zh">练习一 — QUERER、PODER 还是 PEDIR？</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> una paella. (want)</li>
-          <li>¿<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> usted traerme la carta? (can you)</li>
-          <li>Ella va a <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> el gazpacho. (order)</li>
-          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> agua, por favor. (want)</li>
-          <li>¿<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> recomendarme algo? (can you)</li>
-          <li>Ellos van a <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> postre. (order)</li>
+          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> una paella. (want)</li>
+          <li>¿<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> usted traerme la carta? (can you)</li>
+          <li>Ella va a <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> el gazpacho. (order)</li>
+          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> agua, por favor. (want)</li>
+          <li>¿<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> recomendarme algo? (can you)</li>
+          <li>Ellos van a <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> postre. (order)</li>
         </ol>
         </div>
 
         <h4><span class="lang-en">Exercise 2 — Choose the correct article</span><span class="lang-zh">练习二 — 选择正确的冠词</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>Me gusta <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> café. (general)</li>
-          <li>Quiero <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> café, por favor. (ordering)</li>
-          <li>Me encanta <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> paella. (general)</li>
-          <li>Voy a pedir <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> paella. (ordering)</li>
-          <li>¿Le gusta <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> vino? (general)</li>
-          <li>Quisiera <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> vino tinto. (ordering)</li>
+          <li>Me gusta <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> café. (general)</li>
+          <li>Quiero <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> café, por favor. (ordering)</li>
+          <li>Me encanta <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> paella. (general)</li>
+          <li>Voy a pedir <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> paella. (ordering)</li>
+          <li>¿Le gusta <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> vino? (general)</li>
+          <li>Quisiera <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> vino tinto. (ordering)</li>
         </ol>
         </div>
 
         <h4><span class="lang-en">Exercise 3 — Find the error</span><span class="lang-zh">练习三 — 找出错误</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>Quero una paella. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Puede usted traerme un agua, por favor? (missing word) → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Esta sopa es muy rica ahora mismo. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Voy a pido el gazpacho. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>La cuenta por favor, quisiera. (word order) → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>Quero una paella. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Puede usted traerme un agua, por favor? (missing word) → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Esta sopa es muy rica ahora mismo. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Voy a pido el gazpacho. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>La cuenta por favor, quisiera. (word order) → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
         </ol>
         </div>
       </div>
@@ -395,12 +395,12 @@
 
         <h4><span class="lang-en">Comprehension questions</span><span class="lang-zh">理解问题</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>¿Qué pide Pablo de primer plato? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Qué recomienda el camarero? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Qué pide Pablo de beber? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Pide postre Pablo? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>¿Qué pide Pablo de primer plato? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Qué recomienda el camarero? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Qué pide Pablo de beber? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Pide postre Pablo? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
         </ol>
         </div>
       </div>
@@ -426,12 +426,12 @@
         <p class="lang-en-block">Look at the answer. What was the question?</p>
         <p class="lang-zh-block">看答案，写出对应的问句。</p>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Quiero el gazpacho, por favor.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ La paella está riquísima hoy.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Sí, claro, ahora mismo le traigo agua.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ No, gracias, solo la cuenta.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Quiero el gazpacho, por favor.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ La paella está riquísima hoy.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Sí, claro, ahora mismo le traigo agua.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ No, gracias, solo la cuenta.</li>
         </ol>
         </div>
       </div>
@@ -450,16 +450,16 @@
         <p class="lang-en-block">Roleplay a full restaurant order with your teacher: greet the waiter, ask what they recommend, order a first course, main course, and a drink, then ask for the bill.</p>
         <p class="lang-zh-block">和老师角色扮演一次完整的餐厅点餐：问候服务员，询问推荐菜品，点头盘、主菜和饮品，最后要账单。</p>
 
-        <div style="margin-top:24px;border-top:1px solid #f3c9d8;padding-top:20px;">
-          <p class="lang-en-block" style="color:#8a5b7a;font-size:.88rem;margin-bottom:10px;">🍽️ Order your meal — Brady is the waiter.</p>
-          <p class="lang-zh-block" style="color:#8a5b7a;font-size:.88rem;margin-bottom:10px;">🍽️ 点餐——Brady 扮演服务员。</p>
-          <div style="border:1px solid #f3c9d8;border-radius:12px;overflow:hidden;
-               box-shadow:0 2px 8px rgba(255,45,85,.06);">
+        <div style="margin-top:24px;border-top:1px solid #bfe3eb;padding-top:20px;">
+          <p class="lang-en-block" style="color:#47697a;font-size:.88rem;margin-bottom:10px;">🍽️ Order your meal — Brady is the waiter.</p>
+          <p class="lang-zh-block" style="color:#47697a;font-size:.88rem;margin-bottom:10px;">🍽️ 点餐——Brady 扮演服务员。</p>
+          <div style="border:1px solid #bfe3eb;border-radius:12px;overflow:hidden;
+               box-shadow:0 2px 8px rgba(15,111,142,.06);">
             <iframe src="../../../tools/restaurant-menu.html" style="width:100%;height:700px;border:none;"
               frameborder="0" loading="lazy"></iframe>
           </div>
           <p style="text-align:right;margin-top:6px;font-size:11px;">
-            <a href="../../../tools/restaurant-menu.html" target="_blank" style="color:#b3125b;">
+            <a href="../../../tools/restaurant-menu.html" target="_blank" style="color:#0f6583;">
               ↗ <span class="lang-en">Open as standalone</span><span class="lang-zh">单独打开</span>
             </a>
           </p>
@@ -594,26 +594,26 @@
         <p class="lang-zh-block">将以下练习复制到你的 Google Doc 中并填空。完成后在下方核对答案。</p>
 
         <div class="exercise-block" style="background:#ffffff; padding:16px; border-radius:8px; margin:12px 0; font-size:14px; line-height:2;">
-          <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+          <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
           <p><strong>Part 1 — QUERER, PODER, PEDIR (QUERER、PODER、PEDIR)</strong></p>
-          <p>1. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> una paella. (want)</p>
-          <p>2. ¿<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> usted traerme agua? (can you)</p>
-          <p>3. Ella va a <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> el gazpacho. (order)</p>
-          <p>4. Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> la cuenta. (want)</p>
-          <p>5. ¿<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> recomendarme algo? (can you)</p>
+          <p>1. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> una paella. (want)</p>
+          <p>2. ¿<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> usted traerme agua? (can you)</p>
+          <p>3. Ella va a <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> el gazpacho. (order)</p>
+          <p>4. Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> la cuenta. (want)</p>
+          <p>5. ¿<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> recomendarme algo? (can you)</p>
 
           <br>
           <p><strong>Part 2 — Article choice (冠词选择)</strong></p>
-          <p>1. Me gusta <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> café. (general)</p>
-          <p>2. Quiero <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> café. (ordering)</p>
-          <p>3. Me encanta <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> paella. (general)</p>
-          <p>4. Voy a pedir <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> paella. (ordering)</p>
-          <p>5. Quisiera <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> vino tinto. (ordering)</p>
+          <p>1. Me gusta <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> café. (general)</p>
+          <p>2. Quiero <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> café. (ordering)</p>
+          <p>3. Me encanta <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> paella. (general)</p>
+          <p>4. Voy a pedir <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> paella. (ordering)</p>
+          <p>5. Quisiera <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> vino tinto. (ordering)</p>
         </div>
 
         <details style="margin-top:8px;">
-          <summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
-          <div style="background:#fff4f7; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
+          <summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <div style="background:#f1fafc; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
             <p><strong>Part 1:</strong> 1. quiero · 2. Puede · 3. pedir · 4. queremos · 5. Puede</p>
             <p><strong>Part 2:</strong> 1. el · 2. un · 3. la · 4. una · 5. un</p>
           </div>
@@ -639,16 +639,16 @@
 function setLang(lang) {
   if (lang === 'zh') {
     document.body.classList.add('zh');
-    document.getElementById('btn-zh').style.background = '#c4123a';
+    document.getElementById('btn-zh').style.background = '#0b5670';
     document.getElementById('btn-zh').style.color = 'white';
     document.getElementById('btn-en').style.background = '#ffffff';
-    document.getElementById('btn-en').style.color = '#8a5b7a';
+    document.getElementById('btn-en').style.color = '#47697a';
   } else {
     document.body.classList.remove('zh');
-    document.getElementById('btn-en').style.background = '#c4123a';
+    document.getElementById('btn-en').style.background = '#0b5670';
     document.getElementById('btn-en').style.color = 'white';
     document.getElementById('btn-zh').style.background = '#ffffff';
-    document.getElementById('btn-zh').style.color = '#8a5b7a';
+    document.getElementById('btn-zh').style.color = '#47697a';
   }
   localStorage.setItem('lang', lang);
 }

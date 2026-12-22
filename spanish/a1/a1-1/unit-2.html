@@ -21,7 +21,7 @@
       max-width: 440px;
       margin: 1.5rem auto 0;
       text-align: center;
-      box-shadow: 0 4px 16px rgba(255,45,85,0.08);
+      box-shadow: 0 4px 16px rgba(15,111,142,0.08);
     }
     .cr-card-sub {
       font-size: 0.85rem;
@@ -92,7 +92,7 @@
     /* ── mini-practice section ── */
     .mini-prac {
       background: var(--green-tint);
-      border: 1px solid #f6b8cb;
+      border: 1px solid #a9d9e5;
       border-radius: 10px;
       padding: 18px 20px 20px;
       margin: 20px 0 4px;
@@ -152,20 +152,20 @@
     .ex-clear-btn {
       float: right;
       background: none;
-      border: 1px solid #b3125b;
-      color: #b3125b;
+      border: 1px solid #0f6583;
+      color: #0f6583;
       border-radius: 5px;
       padding: 3px 10px;
       font-size: 12px;
       cursor: pointer;
       margin-bottom: 8px;
     }
-    .ex-clear-btn:hover { background: #fff4f7; }
+    .ex-clear-btn:hover { background: #f1fafc; }
     input.ex-input { vertical-align: middle; }
     /* ── nationality drill ── */
     :root { --ser-card:#ffffff; --ser-correct:#38763a; --ser-correct-tint:#edf7ed; --ser-correct-border:#82c082; --ser-wrong:#ae3020; --ser-wrong-tint:#fdf2f1; --ser-wrong-border:#d09080; }
-    @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ser-card:#2d0a2e;--ser-correct:#5ca85c;--ser-correct-tint:#142014;--ser-correct-border:#4a8050;--ser-wrong:#d05848;--ser-wrong-tint:#2a1414;--ser-wrong-border:#9a4030;}}
-    :root[data-theme="dark"]{--ser-card:#2d0a2e;--ser-correct:#5ca85c;--ser-correct-tint:#142014;--ser-correct-border:#4a8050;--ser-wrong:#d05848;--ser-wrong-tint:#2a1414;--ser-wrong-border:#9a4030;}
+    @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ser-card:#0b3247;--ser-correct:#5ca85c;--ser-correct-tint:#142014;--ser-correct-border:#4a8050;--ser-wrong:#d05848;--ser-wrong-tint:#2a1414;--ser-wrong-border:#9a4030;}}
+    :root[data-theme="dark"]{--ser-card:#0b3247;--ser-correct:#5ca85c;--ser-correct-tint:#142014;--ser-correct-border:#4a8050;--ser-wrong:#d05848;--ser-wrong-tint:#2a1414;--ser-wrong-border:#9a4030;}
     .ser-drill { margin-top:16px; }
     .ser-drill .sd-prog { height:5px;background:var(--border);border-radius:99px;overflow:hidden;margin-bottom:14px; }
     .ser-drill .sd-prog-fill { height:100%;background:var(--green);border-radius:99px;transition:width .4s ease;width:0%; }
@@ -177,7 +177,7 @@
     .ser-drill .sd-btns { display:flex;justify-content:center;gap:10px;margin-top:12px; }
     .ser-drill .sd-btn { padding:9px 24px;border:none;border-radius:8px;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit; }
     .ser-drill .sd-check { background:var(--green);color:#fff; }
-    .ser-drill .sd-next { background:var(--warm-brown,#b3125b);color:#fff; }
+    .ser-drill .sd-next { background:var(--warm-brown,#0f6583);color:#fff; }
     .ser-drill .sd-summary { text-align:center;padding:28px 20px; }
     .ser-drill .sd-sum-score { font-size:2rem;font-weight:700;color:var(--green);margin-bottom:16px; }
     .ser-drill .sd-retry { background:var(--green);color:#fff;padding:10px 28px;border:none;border-radius:8px;font-size:.95rem;font-weight:600;cursor:pointer;font-family:inherit; }
@@ -200,12 +200,12 @@
         id="site-search"
         placeholder="Search units... / 搜索单元..."
         oninput="runSearch(this.value)"
-        onfocus="showResults(); this.style.borderColor='#ff2d55'"
-        onblur="setTimeout(hideResults,200); this.style.borderColor='#f3c9d8'"
-        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #f3c9d8;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
+        onfocus="showResults(); this.style.borderColor='#0f6f8e'"
+        onblur="setTimeout(hideResults,200); this.style.borderColor='#bfe3eb'"
+        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #bfe3eb;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
       >
-      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#b08aa3;font-size:14px;">🔍</span>
-      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #f3c9d8;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
+      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#7597a6;font-size:14px;">🔍</span>
+      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #bfe3eb;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
     </div>
   </nav>
 </header>
@@ -216,9 +216,9 @@
 
 <main>
   <div style="display:flex; justify-content:flex-end; padding: 8px 0 0;">
-    <div style="display:flex; gap:0; border:1px solid #f3c9d8; border-radius:6px; overflow:hidden;">
-      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#c4123a; color:white;">EN</button>
-      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#ffffff; color:#8a5b7a;">中文</button>
+    <div style="display:flex; gap:0; border:1px solid #bfe3eb; border-radius:6px; overflow:hidden;">
+      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#0b5670; color:white;">EN</button>
+      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#ffffff; color:#47697a;">中文</button>
     </div>
   </div>
 
@@ -280,19 +280,19 @@
           <div class="ex-block">
           <button class="ex-clear-btn" onclick="this.closest('.ex-block').querySelectorAll('input').forEach(function(i){i.value=''})">Clear / 清空</button>
           <ol>
-            <li>Sofía es de Argentina. Sofía es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Carlos es de México. Carlos es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Ana es de España. Ana es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Wei es de Cuba. Wei es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Pablo es de Chile. Pablo es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Sara es de Venezuela. Sara es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Ming es de Perú. Ming es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Elena es de Colombia. Elena es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+            <li>Sofía es de Argentina. Sofía es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Carlos es de México. Carlos es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Ana es de España. Ana es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Wei es de Cuba. Wei es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Pablo es de Chile. Pablo es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Sara es de Venezuela. Sara es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Ming es de Perú. Ming es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Elena es de Colombia. Elena es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
           </ol>
           </div>
           <details style="margin-top:8px;">
-            <summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
-            <div style="background:#fff4f7; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
+            <summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+            <div style="background:#f1fafc; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
               <p>1. argentina &nbsp;2. mexicano &nbsp;3. española &nbsp;4. cubano &nbsp;5. chileno &nbsp;6. venezolana &nbsp;7. peruano &nbsp;8. colombiana</p>
             </div>
           </details>
@@ -344,19 +344,19 @@
           <div class="ex-block">
           <button class="ex-clear-btn" onclick="this.closest('.ex-block').querySelectorAll('input').forEach(function(i){i.value=''})">Clear / 清空</button>
           <ol>
-            <li>Marie es de Francia. Marie es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Hans es de Alemania. Hans es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Yuki es de Japón. Yuki es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Li es de China. Li es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Emma es de Reino Unido. Emma es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>João es de Portugal. João es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Min es de Corea del Sur. Min es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Priya es de India. Priya es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+            <li>Marie es de Francia. Marie es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Hans es de Alemania. Hans es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Yuki es de Japón. Yuki es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Li es de China. Li es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Emma es de Reino Unido. Emma es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>João es de Portugal. João es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Min es de Corea del Sur. Min es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Priya es de India. Priya es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
           </ol>
           </div>
           <details style="margin-top:8px;">
-            <summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
-            <div style="background:#fff4f7; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
+            <summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+            <div style="background:#f1fafc; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
               <p>1. francesa &nbsp;2. alemán &nbsp;3. japonés &nbsp;4. chino &nbsp;5. británica &nbsp;6. portugués &nbsp;7. surcoreano &nbsp;8. india</p>
             </div>
           </details>
@@ -407,19 +407,19 @@
           <div class="ex-block">
           <button class="ex-clear-btn" onclick="this.closest('.ex-block').querySelectorAll('input').forEach(function(i){i.value=''})">Clear / 清空</button>
           <ol>
-            <li>Amara es de Nigeria. Amara es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>John es de Estados Unidos. John es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Fatima es de Marruecos. Fatima es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Lucas es de Brasil. Lucas es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Sarah es de Canadá. Sarah es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Omar es de Egipto. Omar es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Lily es de Australia. Lily es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-            <li>Zara es de Kenia. Zara es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+            <li>Amara es de Nigeria. Amara es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>John es de Estados Unidos. John es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Fatima es de Marruecos. Fatima es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Lucas es de Brasil. Lucas es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Sarah es de Canadá. Sarah es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Omar es de Egipto. Omar es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Lily es de Australia. Lily es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+            <li>Zara es de Kenia. Zara es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
           </ol>
           </div>
           <details style="margin-top:8px;">
-            <summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
-            <div style="background:#fff4f7; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
+            <summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+            <div style="background:#f1fafc; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
               <p>1. nigeriana &nbsp;2. estadounidense &nbsp;3. marroquí &nbsp;4. brasileño &nbsp;5. canadiense &nbsp;6. egipcio &nbsp;7. australiana &nbsp;8. keniana</p>
             </div>
           </details>
@@ -505,12 +505,12 @@
         <div class="ex-block">
         <button class="ex-clear-btn" onclick="this.closest('.ex-block').querySelectorAll('input').forEach(function(i){i.value=''})">Clear / 清空</button>
         <ol>
-          <li>Carlos es de México. Carlos es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">.</li>
-          <li>Sara es de Francia. Sara es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">.</li>
-          <li>Ming es de China. Ming es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">.</li>
-          <li>Elena es de Alemania. Elena es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">.</li>
-          <li>Pablo es de Argentina. Pablo es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">.</li>
-          <li>Li es de Estados Unidos. Li es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">.</li>
+          <li>Carlos es de México. Carlos es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">.</li>
+          <li>Sara es de Francia. Sara es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">.</li>
+          <li>Ming es de China. Ming es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">.</li>
+          <li>Elena es de Alemania. Elena es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">.</li>
+          <li>Pablo es de Argentina. Pablo es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">.</li>
+          <li>Li es de Estados Unidos. Li es <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">.</li>
         </ol>
         </div>
 
@@ -518,12 +518,12 @@
         <div class="ex-block">
         <button class="ex-clear-btn" onclick="this.closest('.ex-block').querySelectorAll('input').forEach(function(i){i.value=''})">Clear / 清空</button>
         <ol>
-          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> de China.</li>
-          <li>Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> estudiante, ¿verdad?</li>
-          <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> médica.</li>
-          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> de España.</li>
-          <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> ingenieros.</li>
-          <li>¿Usted <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> profesor?</li>
+          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> de China.</li>
+          <li>Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> estudiante, ¿verdad?</li>
+          <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> médica.</li>
+          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> de España.</li>
+          <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> ingenieros.</li>
+          <li>¿Usted <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> profesor?</li>
         </ol>
         </div>
 
@@ -531,11 +531,11 @@
         <div class="ex-block">
         <button class="ex-clear-btn" onclick="this.closest('.ex-block').querySelectorAll('input').forEach(function(i){i.value=''})">Clear / 清空</button>
         <ol>
-          <li>Soy un médico. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Ella es Española. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Wei es china. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Soy una profesora. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Carlos es Mexicano. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>Soy un médico. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Ella es Española. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Wei es china. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Soy una profesora. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Carlos es Mexicano. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
         </ol>
         </div>
       </div>
@@ -571,10 +571,10 @@
         <div class="ex-block">
         <button class="ex-clear-btn" onclick="this.closest('.ex-block').querySelectorAll('input').forEach(function(i){i.value=''})">Clear / 清空</button>
         <ol>
-          <li>¿De dónde es Wei? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿A qué se dedica Ana? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Es profesora de español Ana? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿De dónde es Carlos? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>¿De dónde es Wei? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿A qué se dedica Ana? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Es profesora de español Ana? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿De dónde es Carlos? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
         </ol>
         </div>
       </div>
@@ -603,10 +603,10 @@
         <div class="ex-block">
         <button class="ex-clear-btn" onclick="this.closest('.ex-block').querySelectorAll('input').forEach(function(i){i.value=''})">Clear / 清空</button>
         <ol>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:0; margin-right:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Soy de Perú.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:0; margin-right:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Sara es profesora.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:0; margin-right:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Sí, soy argentino.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:0; margin-right:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Soy chino.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:0; margin-right:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Soy de Perú.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:0; margin-right:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Sara es profesora.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:0; margin-right:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Sí, soy argentino.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:0; margin-right:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Soy chino.</li>
         </ol>
         </div>
       </div>
@@ -908,24 +908,24 @@
         <div class="ex-block" style="background:#ffffff; padding:16px; border-radius:8px; margin:12px 0; font-size:14px; line-height:2;">
           <button class="ex-clear-btn" onclick="this.closest('.ex-block').querySelectorAll('input').forEach(function(i){i.value=''})">Clear / 清空</button>
           <p><strong>Part 1 — Complete with SER + nationality (用 SER + 国籍填空)</strong></p>
-          <p>1. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (China).</p>
-          <p>2. Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (México).</p>
-          <p>3. Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (Francia).</p>
-          <p>4. Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (España).</p>
-          <p>5. Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (Alemania).</p>
-          <p>6. Usted <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (Argentina).</p>
+          <p>1. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (China).</p>
+          <p>2. Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (México).</p>
+          <p>3. Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (Francia).</p>
+          <p>4. Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (España).</p>
+          <p>5. Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (Alemania).</p>
+          <p>6. Usted <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (Argentina).</p>
 
           <br>
           <p><strong>Part 2 — Correct the mistake (找出错误并改正)</strong></p>
-          <p>1. Soy un médico. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></p>
-          <p>2. Ella es Española. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></p>
-          <p>3. Carlos es Mexicano. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></p>
-          <p>4. Soy una profesora. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></p>
+          <p>1. Soy un médico. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></p>
+          <p>2. Ella es Española. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></p>
+          <p>3. Carlos es Mexicano. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></p>
+          <p>4. Soy una profesora. → <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#fff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></p>
         </div>
 
         <details style="margin-top:8px;">
-          <summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
-          <div style="background:#fff4f7; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
+          <summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <div style="background:#f1fafc; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
             <p><strong>Part 1:</strong> 1. soy chino/china · 2. eres mexicano/mexicana · 3. es francesa · 4. somos españoles/españolas · 5. son alemanes · 6. es argentino/argentina</p>
             <p><strong>Part 2:</strong> 1. Soy médico · 2. Ella es española · 3. Carlos es mexicano · 4. Soy profesora</p>
           </div>
@@ -951,16 +951,16 @@
 function setLang(lang) {
   if (lang === 'zh') {
     document.body.classList.add('zh');
-    document.getElementById('btn-zh').style.background = '#c4123a';
+    document.getElementById('btn-zh').style.background = '#0b5670';
     document.getElementById('btn-zh').style.color = 'white';
     document.getElementById('btn-en').style.background = '#ffffff';
-    document.getElementById('btn-en').style.color = '#8a5b7a';
+    document.getElementById('btn-en').style.color = '#47697a';
   } else {
     document.body.classList.remove('zh');
-    document.getElementById('btn-en').style.background = '#c4123a';
+    document.getElementById('btn-en').style.background = '#0b5670';
     document.getElementById('btn-en').style.color = 'white';
     document.getElementById('btn-zh').style.background = '#ffffff';
-    document.getElementById('btn-zh').style.color = '#8a5b7a';
+    document.getElementById('btn-zh').style.color = '#47697a';
   }
   localStorage.setItem('lang', lang);
 }

@@ -18,7 +18,7 @@
 
     .mini-prac {
       background: var(--green-tint);
-      border: 1px solid #f6b8cb;
+      border: 1px solid #a9d9e5;
       border-radius: 10px;
       padding: 18px 20px 20px;
       margin: 20px 0 4px;
@@ -61,12 +61,12 @@
         id="site-search"
         placeholder="Search units... / 搜索单元..."
         oninput="runSearch(this.value)"
-        onfocus="showResults(); this.style.borderColor='#ff2d55'"
-        onblur="setTimeout(hideResults,200); this.style.borderColor='#f3c9d8'"
-        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #f3c9d8;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
+        onfocus="showResults(); this.style.borderColor='#0f6f8e'"
+        onblur="setTimeout(hideResults,200); this.style.borderColor='#bfe3eb'"
+        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #bfe3eb;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
       >
-      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#b08aa3;font-size:14px;">🔍</span>
-      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #f3c9d8;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
+      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#7597a6;font-size:14px;">🔍</span>
+      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #bfe3eb;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
     </div>
   </nav>
 </header>
@@ -77,9 +77,9 @@
 
 <main>
   <div style="display:flex; justify-content:flex-end; padding: 8px 0 0;">
-    <div style="display:flex; gap:0; border:1px solid #f3c9d8; border-radius:6px; overflow:hidden;">
-      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#c4123a; color:white;">EN</button>
-      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#ffffff; color:#8a5b7a;">中文</button>
+    <div style="display:flex; gap:0; border:1px solid #bfe3eb; border-radius:6px; overflow:hidden;">
+      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#0b5670; color:white;">EN</button>
+      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#ffffff; color:#47697a;">中文</button>
     </div>
   </div>
 
@@ -140,17 +140,17 @@
           <h4><span class="lang-en">🟢 Mini-Practice A — Clothing</span><span class="lang-zh">🟢 迷你练习 A — 服装</span></h4>
           <h4 style="margin-top:12px;"><span class="lang-en">Exercise 1 — El or La? (or Los / Las for plurals)</span><span class="lang-zh">练习一 — El 还是 La？（复数用 Los / Las）</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> camiseta</li>
-              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> pantalón</li>
-              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> vestido</li>
-              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> zapatos</li>
-              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> abrigo</li>
-              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> falda</li>
+              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> camiseta</li>
+              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> pantalón</li>
+              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> vestido</li>
+              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> zapatos</li>
+              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> abrigo</li>
+              <li><input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> falda</li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>la</li>
               <li>el</li>
@@ -165,16 +165,16 @@
           <p class="lang-en-block">How do you ask these questions in a shop?</p>
           <p class="lang-zh-block">在商店里怎么问这些问题？</p>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>How much does it cost? → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>Do you have this in size M? → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>Can I try it on? → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>Where are the changing rooms? → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>I'll take it. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>How much does it cost? → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>Do you have this in size M? → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>Can I try it on? → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>Where are the changing rooms? → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>I'll take it. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>¿Cuánto cuesta?</li>
               <li>¿Tiene esto en talla M?</li>
@@ -210,17 +210,17 @@
           <h4><span class="lang-en">🟢 Mini-Practice B — OD pronouns &amp; QUEDAR</span><span class="lang-zh">🟢 迷你练习 B — 宾语代词与 QUEDAR</span></h4>
           <h4 style="margin-top:12px;"><span class="lang-en">Exercise 1 — Replace with the OD pronoun.</span><span class="lang-zh">练习一 — 用宾语代词替换。</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Quiero comprar el abrigo. → Quiero comprar <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>Voy a probar la falda. → Voy a probar <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>No me gustan los zapatos. → No <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> quiero.</li>
-              <li>¿Tienes la camiseta en azul? → ¿<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> tienes en azul?</li>
-              <li>Voy a llevar los pantalones. → Voy a llevar <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>No quiero comprar el bolso. → No <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> quiero comprar.</li>
+              <li>Quiero comprar el abrigo. → Quiero comprar <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>Voy a probar la falda. → Voy a probar <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>No me gustan los zapatos. → No <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> quiero.</li>
+              <li>¿Tienes la camiseta en azul? → ¿<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> tienes en azul?</li>
+              <li>Voy a llevar los pantalones. → Voy a llevar <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>No quiero comprar el bolso. → No <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> quiero comprar.</li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>comprarlo</li>
               <li>probarla</li>
@@ -235,16 +235,16 @@
           <p class="lang-en-block">How does the clothing fit? Complete with the right form of QUEDAR.</p>
           <p class="lang-zh-block">衣服合不合身？用 QUEDAR 的正确形式完成句子。</p>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Este vestido me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> grande.</li>
-              <li>Estos zapatos me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> perfectos.</li>
-              <li>La chaqueta te <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> muy bien.</li>
-              <li>Estos pantalones te <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> pequeños.</li>
-              <li>¿Cómo te <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> la camiseta?</li>
+              <li>Este vestido me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> grande.</li>
+              <li>Estos zapatos me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> perfectos.</li>
+              <li>La chaqueta te <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> muy bien.</li>
+              <li>Estos pantalones te <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> pequeños.</li>
+              <li>¿Cómo te <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> la camiseta?</li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>queda</li>
               <li>quedan</li>
@@ -305,39 +305,39 @@
       <div class="panel-body">
         <h4><span class="lang-en">Exercise 1 — Replace with the correct OD pronoun</span><span class="lang-zh">练习一 — 用正确的直接宾语代词替换</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>¿La camisa? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> quiero.</li>
-          <li>¿El vestido? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> compro.</li>
-          <li>¿Los zapatos? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> necesito.</li>
-          <li>¿Las faldas? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> tengo.</li>
-          <li>¿El abrigo? Voy a comprar<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">.</li>
-          <li>¿La chaqueta? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> quiero probar.</li>
+          <li>¿La camisa? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> quiero.</li>
+          <li>¿El vestido? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> compro.</li>
+          <li>¿Los zapatos? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> necesito.</li>
+          <li>¿Las faldas? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> tengo.</li>
+          <li>¿El abrigo? Voy a comprar<input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">.</li>
+          <li>¿La chaqueta? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> quiero probar.</li>
         </ol>
         </div>
 
         <h4><span class="lang-en">Exercise 2 — COSTAR or QUEDAR?</span><span class="lang-zh">练习二 — COSTAR 还是 QUEDAR？</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>¿Cuánto <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> esta camisa?</li>
-          <li>Esta falda me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> pequeña.</li>
-          <li>Los zapatos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> 40 euros.</li>
-          <li>El vestido te <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> muy bien.</li>
-          <li>¿Cuánto <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> los pantalones?</li>
-          <li>La chaqueta me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> grande.</li>
+          <li>¿Cuánto <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> esta camisa?</li>
+          <li>Esta falda me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> pequeña.</li>
+          <li>Los zapatos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> 40 euros.</li>
+          <li>El vestido te <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> muy bien.</li>
+          <li>¿Cuánto <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> los pantalones?</li>
+          <li>La chaqueta me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> grande.</li>
         </ol>
         </div>
 
         <h4><span class="lang-en">Exercise 3 — Find the error</span><span class="lang-zh">练习三 — 找出错误</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>Lo quiero comprarlo. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Me gusta queda esta camisa. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Cuesta cuánto? → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>La voy a comprar lo. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Esta camisa me queda bien a mí gusta. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>Lo quiero comprarlo. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Me gusta queda esta camisa. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Cuesta cuánto? → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>La voy a comprar lo. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Esta camisa me queda bien a mí gusta. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
         </ol>
         </div>
       </div>
@@ -369,12 +369,12 @@
 
         <h4><span class="lang-en">Comprehension questions</span><span class="lang-zh">理解问题</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>¿Qué quiere comprar Li? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Cuánto cuesta la camisa? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Qué talla pide Li? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Le queda bien la camisa a Li? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>¿Qué quiere comprar Li? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Cuánto cuesta la camisa? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Qué talla pide Li? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Le queda bien la camisa a Li? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
         </ol>
         </div>
       </div>
@@ -400,12 +400,12 @@
         <p class="lang-en-block">Look at the answer. What was the question?</p>
         <p class="lang-zh-block">看答案，写出对应的问句。</p>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Cuesta 30 euros.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Sí, la tenemos en talla grande.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Te queda perfecto.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ No, no está de oferta.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Cuesta 30 euros.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Sí, la tenemos en talla grande.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Te queda perfecto.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ No, no está de oferta.</li>
         </ol>
         </div>
       </div>
@@ -471,26 +471,26 @@
         <p class="lang-zh-block">将以下练习复制到你的 Google Doc 中并填空。完成后在下方核对答案。</p>
 
         <div class="exercise-block" style="background:#ffffff; padding:16px; border-radius:8px; margin:12px 0; font-size:14px; line-height:2;">
-          <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+          <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
           <p><strong>Part 1 — Direct object pronouns (直接宾语代词)</strong></p>
-          <p>1. ¿La camisa? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> quiero.</p>
-          <p>2. ¿El vestido? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> compro.</p>
-          <p>3. ¿Los zapatos? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> necesito.</p>
-          <p>4. ¿Las faldas? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> tengo.</p>
-          <p>5. ¿La chaqueta? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> quiero probar.</p>
+          <p>1. ¿La camisa? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> quiero.</p>
+          <p>2. ¿El vestido? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> compro.</p>
+          <p>3. ¿Los zapatos? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> necesito.</p>
+          <p>4. ¿Las faldas? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> tengo.</p>
+          <p>5. ¿La chaqueta? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> quiero probar.</p>
 
           <br>
           <p><strong>Part 2 — COSTAR or QUEDAR (COSTAR 还是 QUEDAR)</strong></p>
-          <p>1. ¿Cuánto <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> esta camisa?</p>
-          <p>2. Esta falda me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> pequeña.</p>
-          <p>3. Los zapatos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> 40 euros.</p>
-          <p>4. El vestido te <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> muy bien.</p>
-          <p>5. La chaqueta me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> grande.</p>
+          <p>1. ¿Cuánto <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> esta camisa?</p>
+          <p>2. Esta falda me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> pequeña.</p>
+          <p>3. Los zapatos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> 40 euros.</p>
+          <p>4. El vestido te <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> muy bien.</p>
+          <p>5. La chaqueta me <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> grande.</p>
         </div>
 
         <details style="margin-top:8px;">
-          <summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
-          <div style="background:#fff4f7; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
+          <summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <div style="background:#f1fafc; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
             <p><strong>Part 1:</strong> 1. La · 2. Lo · 3. Los · 4. Las · 5. La</p>
             <p><strong>Part 2:</strong> 1. cuesta · 2. queda · 3. cuestan · 4. queda · 5. queda</p>
           </div>
@@ -516,16 +516,16 @@
 function setLang(lang) {
   if (lang === 'zh') {
     document.body.classList.add('zh');
-    document.getElementById('btn-zh').style.background = '#c4123a';
+    document.getElementById('btn-zh').style.background = '#0b5670';
     document.getElementById('btn-zh').style.color = 'white';
     document.getElementById('btn-en').style.background = '#ffffff';
-    document.getElementById('btn-en').style.color = '#8a5b7a';
+    document.getElementById('btn-en').style.color = '#47697a';
   } else {
     document.body.classList.remove('zh');
-    document.getElementById('btn-en').style.background = '#c4123a';
+    document.getElementById('btn-en').style.background = '#0b5670';
     document.getElementById('btn-en').style.color = 'white';
     document.getElementById('btn-zh').style.background = '#ffffff';
-    document.getElementById('btn-zh').style.color = '#8a5b7a';
+    document.getElementById('btn-zh').style.color = '#47697a';
   }
   localStorage.setItem('lang', lang);
 }

@@ -6,9 +6,9 @@
   <title>Body Map · Spanish with Brady</title>
   <style>
     :root {
-      --bg:#ffffff; --green:#ff2d55; --brown:#2d0a2e;
-      --card:#ffffff; --border:#f3c9d8; --muted:#8a5b7a;
-      --warm:#b3125b; --radius:12px; --gtint:#fff4f7;
+      --bg:#ffffff; --green:#0f6f8e; --brown:#0b3247;
+      --card:#ffffff; --border:#bfe3eb; --muted:#47697a;
+      --warm:#0f6583; --radius:12px; --gtint:#f1fafc;
     }
     *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
     body { font-family:system-ui,-apple-system,sans-serif;
@@ -38,7 +38,7 @@
     .body-container { position:relative; display:inline-block;
       max-width:280px; width:100%; }
     .body-container img { width:100%; display:block; }
-    .note { background:#ffe9f0; border-left:3px solid var(--warm);
+    .note { background:#e3f5f8; border-left:3px solid var(--warm);
       border-radius:0 8px 8px 0; padding:10px 14px; margin-top:14px;
       font-size:.82rem; line-height:1.6; }
   </style>
@@ -87,27 +87,27 @@
 
       <div id="bm-result" style="text-align:center; margin-top:16px; min-height:60px;">
         <div id="bm-part-name" style="font-size:22px; font-weight:500;
-          color:#2d0a2e; transition:opacity 0.3s;"></div>
-        <div id="bm-sentence" style="font-size:15px; color:#ff2d55;
+          color:#0b3247; transition:opacity 0.3s;"></div>
+        <div id="bm-sentence" style="font-size:15px; color:#0f6f8e;
           margin-top:4px; opacity:0;"></div>
       </div>
 
       <div style="display:flex; gap:8px; justify-content:center;
         margin-top:12px; flex-wrap:wrap;">
         <button onclick="bmRandomPart()"
-          style="padding:8px 16px; background:#ff2d55; color:white;
+          style="padding:8px 16px; background:#0f6f8e; color:white;
           border:none; border-radius:6px; cursor:pointer; font-size:13px;">
           Aleatorio / Random
         </button>
         <button onclick="bmShowSentence()"
-          style="padding:8px 16px; background:#ffffff; color:#b3125b;
-          border:1px solid #f3c9d8; border-radius:6px;
+          style="padding:8px 16px; background:#ffffff; color:#0f6583;
+          border:1px solid #bfe3eb; border-radius:6px;
           cursor:pointer; font-size:13px;">
           Mostrar frase / Show sentence
         </button>
         <button onclick="bmClearAll()"
-          style="padding:8px 16px; background:#ffffff; color:#8a5b7a;
-          border:1px solid #f3c9d8; border-radius:6px;
+          style="padding:8px 16px; background:#ffffff; color:#47697a;
+          border:1px solid #bfe3eb; border-radius:6px;
           cursor:pointer; font-size:13px;">
           Limpiar / Clear
         </button>
@@ -158,7 +158,7 @@
       document.querySelectorAll('.bm-hotspot').forEach(el => {
         if (el.dataset.part === key) {
           el.style.background = 'rgba(196,18,58,0.35)';
-          el.style.border = '2px solid #ff2d55';
+          el.style.border = '2px solid #0f6f8e';
           el.style.borderRadius = '50%';
         } else {
           el.style.background = 'transparent';

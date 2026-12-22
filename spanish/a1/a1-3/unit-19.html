@@ -18,7 +18,7 @@
 
     .mini-prac {
       background: var(--green-tint);
-      border: 1px solid #f6b8cb;
+      border: 1px solid #a9d9e5;
       border-radius: 10px;
       padding: 18px 20px 20px;
       margin: 20px 0 4px;
@@ -61,12 +61,12 @@
         id="site-search"
         placeholder="Search units... / 搜索单元..."
         oninput="runSearch(this.value)"
-        onfocus="showResults(); this.style.borderColor='#ff2d55'"
-        onblur="setTimeout(hideResults,200); this.style.borderColor='#f3c9d8'"
-        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #f3c9d8;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
+        onfocus="showResults(); this.style.borderColor='#0f6f8e'"
+        onblur="setTimeout(hideResults,200); this.style.borderColor='#bfe3eb'"
+        style="width:200px;padding:6px 12px 6px 32px;border:1px solid #bfe3eb;border-radius:20px;font-size:13px;background:#ffffff;outline:none;transition:border-color .15s;"
       >
-      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#b08aa3;font-size:14px;">🔍</span>
-      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #f3c9d8;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
+      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#7597a6;font-size:14px;">🔍</span>
+      <div id="search-results" style="display:none;position:absolute;top:calc(100% + 6px);right:0;width:280px;background:#ffffff;border:1px solid #bfe3eb;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.08);z-index:1000;max-height:320px;overflow-y:auto;"></div>
     </div>
   </nav>
 </header>
@@ -77,9 +77,9 @@
 
 <main>
   <div style="display:flex; justify-content:flex-end; padding: 8px 0 0;">
-    <div style="display:flex; gap:0; border:1px solid #f3c9d8; border-radius:6px; overflow:hidden;">
-      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#c4123a; color:white;">EN</button>
-      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#ffffff; color:#8a5b7a;">中文</button>
+    <div style="display:flex; gap:0; border:1px solid #bfe3eb; border-radius:6px; overflow:hidden;">
+      <button id="btn-en" onclick="setLang('en')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#0b5670; color:white;">EN</button>
+      <button id="btn-zh" onclick="setLang('zh')" style="padding:6px 16px; font-size:13px; font-weight:500; border:none; cursor:pointer; background:#ffffff; color:#47697a;">中文</button>
     </div>
   </div>
 
@@ -158,19 +158,19 @@
           <h4><span class="lang-en">🟢 Mini-Practice A — -AR preterite</span><span class="lang-zh">🟢 迷你练习 A — -AR 过去时</span></h4>
           <h4 style="margin-top:12px;"><span class="lang-en">Exercise 1 — Conjugate in the preterite.</span><span class="lang-zh">练习一 — 用过去时变位动词。</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> mucho ayer. <span class="lang-en">(estudiar)</span></li>
-              <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> con sus amigos el sábado. <span class="lang-en">(cenar)</span></li>
-              <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> tarde al trabajo. <span class="lang-en">(llegar)</span></li>
-              <li>¿Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> el partido anoche? <span class="lang-en">(mirar)</span></li>
-              <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> un viaje el mes pasado. <span class="lang-en">(organizar)</span></li>
-              <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> mis llaves esta mañana. <span class="lang-en">(buscar)</span></li>
-              <li>Vosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> mucho en la fiesta. <span class="lang-en">(bailar)</span></li>
-              <li>Usted <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> muy bien la presentación. <span class="lang-en">(hablar)</span></li>
+              <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> mucho ayer. <span class="lang-en">(estudiar)</span></li>
+              <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> con sus amigos el sábado. <span class="lang-en">(cenar)</span></li>
+              <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> tarde al trabajo. <span class="lang-en">(llegar)</span></li>
+              <li>¿Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> el partido anoche? <span class="lang-en">(mirar)</span></li>
+              <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> un viaje el mes pasado. <span class="lang-en">(organizar)</span></li>
+              <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> mis llaves esta mañana. <span class="lang-en">(buscar)</span></li>
+              <li>Vosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> mucho en la fiesta. <span class="lang-en">(bailar)</span></li>
+              <li>Usted <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> muy bien la presentación. <span class="lang-en">(hablar)</span></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>estudié</li>
               <li>cenó</li>
@@ -185,16 +185,16 @@
 
           <h4 style="margin-top:16px;"><span class="lang-en">Exercise 2 — Present (habitual) or preterite (completed)?</span><span class="lang-zh">练习二 — 现在时（习惯性）还是过去时（已完成）？</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Los lunes <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> en casa. <span class="lang-en">(trabajar — habit)</span><span class="lang-zh">（trabajar — 习惯）</span></li>
-              <li>El lunes pasado <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> en casa. <span class="lang-en">(trabajar — completed)</span><span class="lang-zh">（trabajar — 已完成）</span></li>
-              <li>Normalmente <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> a las 7. <span class="lang-en">(despertarse — habit)</span><span class="lang-zh">（despertarse — 习惯）</span></li>
-              <li>Ayer <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> a las 10. <span class="lang-en">(despertarse — completed)</span><span class="lang-zh">（despertarse — 已完成）</span></li>
-              <li>Los viernes <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> con amigos. <span class="lang-en">(cenar — habit)</span><span class="lang-zh">（cenar — 习惯）</span></li>
+              <li>Los lunes <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> en casa. <span class="lang-en">(trabajar — habit)</span><span class="lang-zh">（trabajar — 习惯）</span></li>
+              <li>El lunes pasado <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> en casa. <span class="lang-en">(trabajar — completed)</span><span class="lang-zh">（trabajar — 已完成）</span></li>
+              <li>Normalmente <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> a las 7. <span class="lang-en">(despertarse — habit)</span><span class="lang-zh">（despertarse — 习惯）</span></li>
+              <li>Ayer <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> a las 10. <span class="lang-en">(despertarse — completed)</span><span class="lang-zh">（despertarse — 已完成）</span></li>
+              <li>Los viernes <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> con amigos. <span class="lang-en">(cenar — habit)</span><span class="lang-zh">（cenar — 习惯）</span></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>trabajo</li>
               <li>trabajé</li>
@@ -226,19 +226,19 @@
           <h4><span class="lang-en">🟢 Mini-Practice B — -ER/-IR preterite</span><span class="lang-zh">🟢 迷你练习 B — -ER/-IR 过去时</span></h4>
           <h4 style="margin-top:12px;"><span class="lang-en">Exercise 1 — Conjugate in the preterite (mix of -AR/-ER/-IR).</span><span class="lang-zh">练习一 — 用过去时变位（-AR/-ER/-IR 混合）。</span></h4>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Ayer yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> una paella. <span class="lang-en">(comer)</span></li>
-              <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> en Madrid dos años. <span class="lang-en">(vivir)</span></li>
-              <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> una película anoche. <span class="lang-en">(ver)</span></li>
-              <li>¿Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> mi mensaje? <span class="lang-en">(recibir)</span></li>
-              <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> agua durante la carrera. <span class="lang-en">(beber)</span></li>
-              <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> a casa a las 10. <span class="lang-en">(volver)</span></li>
-              <li>Wei <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> español en la universidad. <span class="lang-en">(aprender)</span></li>
-              <li>Vosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> mucho en las vacaciones. <span class="lang-en">(comer)</span></li>
+              <li>Ayer yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> una paella. <span class="lang-en">(comer)</span></li>
+              <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> en Madrid dos años. <span class="lang-en">(vivir)</span></li>
+              <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> una película anoche. <span class="lang-en">(ver)</span></li>
+              <li>¿Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> mi mensaje? <span class="lang-en">(recibir)</span></li>
+              <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> agua durante la carrera. <span class="lang-en">(beber)</span></li>
+              <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> a casa a las 10. <span class="lang-en">(volver)</span></li>
+              <li>Wei <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> español en la universidad. <span class="lang-en">(aprender)</span></li>
+              <li>Vosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> mucho en las vacaciones. <span class="lang-en">(comer)</span></li>
             </ol>
           </div>
-          <details><<summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <details><<summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
             <div style="padding:8px 0 4px;"><ol>
               <li>comí</li>
               <li>vivió</li>
@@ -255,13 +255,13 @@
           <p class="lang-en-block">Write 5 real sentences about what you did yesterday using the preterite.</p>
           <p class="lang-zh-block">用过去时写5句关于你昨天做了什么的真实句子。</p>
           <div class="exercise-block">
-            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+            <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
             <ol>
-              <li>Ayer por la mañana <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>Al mediodía <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>Por la tarde <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>Por la noche <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-              <li>Antes de dormir <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+              <li>Ayer por la mañana <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>Al mediodía <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>Por la tarde <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>Por la noche <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+              <li>Antes de dormir <input type="text" class="ex-input" placeholder="..." style="width:280px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
             </ol>
           </div>
         </div>
@@ -328,39 +328,39 @@
       <div class="panel-body">
         <h4><span class="lang-en">Exercise 1 — Complete with the preterite (-AR)</span><span class="lang-zh">练习一 — 用过去时填空（-AR 动词）</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (hablar) con mi madre ayer.</li>
-          <li>Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (trabajar) mucho la semana pasada.</li>
-          <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (estudiar) anoche.</li>
-          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (llegar) tarde.</li>
-          <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (bailar) en la fiesta.</li>
-          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (buscar) mis llaves toda la tarde.</li>
+          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (hablar) con mi madre ayer.</li>
+          <li>Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (trabajar) mucho la semana pasada.</li>
+          <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (estudiar) anoche.</li>
+          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (llegar) tarde.</li>
+          <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (bailar) en la fiesta.</li>
+          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (buscar) mis llaves toda la tarde.</li>
         </ol>
         </div>
 
         <h4><span class="lang-en">Exercise 2 — Complete with the preterite (-ER/-IR)</span><span class="lang-zh">练习二 — 用过去时填空（-ER/-IR 动词）</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (comer) en casa ayer.</li>
-          <li>Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (vivir) en Madrid antes.</li>
-          <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (comer) paella el sábado.</li>
-          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (vivir) en China hace tres años.</li>
-          <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (comer) tarde anoche.</li>
-          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (empezar) a trabajar a las ocho.</li>
+          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (comer) en casa ayer.</li>
+          <li>Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (vivir) en Madrid antes.</li>
+          <li>Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (comer) paella el sábado.</li>
+          <li>Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (vivir) en China hace tres años.</li>
+          <li>Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (comer) tarde anoche.</li>
+          <li>Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (empezar) a trabajar a las ocho.</li>
         </ol>
         </div>
 
         <h4><span class="lang-en">Exercise 3 — Accent or no accent?</span><span class="lang-zh">练习三 — 加重音还是不加？</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>Yo hable / hablé con ella ayer. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>El habla / habló todos los días. (present habit) → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Ayer el comio / comió tarde. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Yo trabajo / trabajé todos los lunes. (present habit) → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>Anoche yo llegue / llegué a las diez. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>Yo hable / hablé con ella ayer. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>El habla / habló todos los días. (present habit) → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Ayer el comio / comió tarde. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Yo trabajo / trabajé todos los lunes. (present habit) → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>Anoche yo llegue / llegué a las diez. → <input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
         </ol>
         </div>
       </div>
@@ -392,12 +392,12 @@
 
         <h4><span class="lang-en">Comprehension questions</span><span class="lang-zh">理解问题</span></h4>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li>¿Qué hizo Carlos ayer por la mañana? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Qué estudió Li? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Con quién habló Li ayer? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
-          <li>¿Por qué llegó tarde Carlos al trabajo? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"></li>
+          <li>¿Qué hizo Carlos ayer por la mañana? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Qué estudió Li? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Con quién habló Li ayer? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
+          <li>¿Por qué llegó tarde Carlos al trabajo? <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"></li>
         </ol>
         </div>
       </div>
@@ -423,12 +423,12 @@
         <p class="lang-en-block">Look at the answer. What was the question?</p>
         <p class="lang-zh-block">看答案，写出对应的问句。</p>
         <div class="exercise-block">
-        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+        <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
         <ol>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Ayer estudié toda la tarde.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Llegué a las nueve.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Hablé con mi profesora.</li>
-          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'">→ Comí en un restaurante.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Ayer estudié toda la tarde.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Llegué a las nueve.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Hablé con mi profesora.</li>
+          <li><input type="text" class="ex-input" placeholder="..." style="width:220px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'">→ Comí en un restaurante.</li>
         </ol>
         </div>
       </div>
@@ -494,26 +494,26 @@
         <p class="lang-zh-block">将以下练习复制到你的 Google Doc 中并填空。完成后在下方核对答案。</p>
 
         <div class="exercise-block" style="background:#ffffff; padding:16px; border-radius:8px; margin:12px 0; font-size:14px; line-height:2;">
-          <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#b3125b; background:none; border:1px solid #f3c9d8; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
+          <div style="text-align:right; margin-bottom:8px;"><button onclick="this.closest('.exercise-block').querySelectorAll('input').forEach(function(i){i.value=''})" style="font-size:12px; color:#0f6583; background:none; border:1px solid #bfe3eb; border-radius:4px; padding:3px 10px; cursor:pointer;">Clear / 清空</button></div>
           <p><strong>Part 1 — Preterite -AR (过去时 -AR 动词)</strong></p>
-          <p>1. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (hablar) con mi madre ayer.</p>
-          <p>2. Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (trabajar) la semana pasada.</p>
-          <p>3. Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (estudiar) anoche.</p>
-          <p>4. Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (llegar) tarde.</p>
-          <p>5. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (empezar) a trabajar temprano.</p>
+          <p>1. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (hablar) con mi madre ayer.</p>
+          <p>2. Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (trabajar) la semana pasada.</p>
+          <p>3. Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (estudiar) anoche.</p>
+          <p>4. Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (llegar) tarde.</p>
+          <p>5. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (empezar) a trabajar temprano.</p>
 
           <br>
           <p><strong>Part 2 — Preterite -ER/-IR (过去时 -ER/-IR 动词)</strong></p>
-          <p>1. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (comer) en casa ayer.</p>
-          <p>2. Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (vivir) en Madrid antes.</p>
-          <p>3. Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (comer) paella el sábado.</p>
-          <p>4. Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (vivir) en China hace tres años.</p>
-          <p>5. Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #f3c9d8; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#ff2d55'" onblur="this.style.borderColor='#f3c9d8'"> (comer) tarde anoche.</p>
+          <p>1. Yo <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (comer) en casa ayer.</p>
+          <p>2. Tú <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (vivir) en Madrid antes.</p>
+          <p>3. Ella <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (comer) paella el sábado.</p>
+          <p>4. Nosotros <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (vivir) en China hace tres años.</p>
+          <p>5. Ellos <input type="text" class="ex-input" placeholder="..." style="width:140px; border:1px solid #bfe3eb; border-radius:6px; padding:4px 10px; font-size:14px; background:#ffffff; margin-left:8px;" onfocus="this.style.borderColor='#0f6f8e'" onblur="this.style.borderColor='#bfe3eb'"> (comer) tarde anoche.</p>
         </div>
 
         <details style="margin-top:8px;">
-          <summary style="cursor:pointer; color:#c4123a; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
-          <div style="background:#fff4f7; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
+          <summary style="cursor:pointer; color:#0b5670; font-weight:500; font-size:13px;"><span class="lang-en">Show answers</span><span class="lang-zh">查看答案</span></summary>
+          <div style="background:#f1fafc; padding:12px; border-radius:8px; margin-top:8px; font-size:13px; line-height:2;">
             <p><strong>Part 1:</strong> 1. hablé · 2. trabajaste · 3. estudió · 4. llegamos · 5. empecé</p>
             <p><strong>Part 2:</strong> 1. comí · 2. viviste · 3. comió · 4. vivimos · 5. comieron</p>
           </div>
@@ -539,16 +539,16 @@
 function setLang(lang) {
   if (lang === 'zh') {
     document.body.classList.add('zh');
-    document.getElementById('btn-zh').style.background = '#c4123a';
+    document.getElementById('btn-zh').style.background = '#0b5670';
     document.getElementById('btn-zh').style.color = 'white';
     document.getElementById('btn-en').style.background = '#ffffff';
-    document.getElementById('btn-en').style.color = '#8a5b7a';
+    document.getElementById('btn-en').style.color = '#47697a';
   } else {
     document.body.classList.remove('zh');
-    document.getElementById('btn-en').style.background = '#c4123a';
+    document.getElementById('btn-en').style.background = '#0b5670';
     document.getElementById('btn-en').style.color = 'white';
     document.getElementById('btn-zh').style.background = '#ffffff';
-    document.getElementById('btn-zh').style.color = '#8a5b7a';
+    document.getElementById('btn-zh').style.color = '#47697a';
   }
   localStorage.setItem('lang', lang);
 }
