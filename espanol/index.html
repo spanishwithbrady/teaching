@@ -91,10 +91,19 @@ details.q summary::after{transition:transform .3s}details.q[open] summary::after
 #intro .rd{position:fixed;inset:0;background:var(--red);clip-path:circle(150vmax at 50% 50%);animation:shr 1.15s .3s cubic-bezier(.76,0,.24,1) forwards}
 @keyframes shr{to{clip-path:circle(15px at 50% 50%)}}
 #intro .tile{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font-family:var(--serif);font-weight:800;font-size:1px;opacity:0;animation:tl .75s 1.45s cubic-bezier(.34,1.56,.64,1) forwards}
-@keyframes tl{0%{opacity:1}100%{opacity:1;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:28px;font-size:58px}}
+@keyframes tl{0%{opacity:1}100%{opacity:1;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;font-size:58px}}
+#intro .tile b{position:relative;font-weight:inherit;line-height:1;margin-top:-.1em}
+#intro .tile::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--sun);opacity:0;animation:sunf .7s 2.95s ease-out forwards}
+@keyframes sunf{to{opacity:1}}
+#intro .box{animation:sunb .8s 2.9s cubic-bezier(.3,0,.3,1)}
+@keyframes sunb{35%{transform:scale(.93)}70%{transform:scale(1.04)}}
+#intro .rays{position:absolute;left:50%;top:50%;width:150px;height:150px;margin:-75px 0 0 -75px;overflow:visible;animation:sunr 26s linear infinite}
+#intro .rays path{fill:none;stroke:var(--tan);stroke-width:7.5;stroke-linecap:round;opacity:0;transform:scale(.62);animation:ray .65s calc(3.05s + var(--r)*.035s) cubic-bezier(.34,1.56,.64,1) forwards}
+@keyframes ray{30%{opacity:1}to{opacity:1;transform:none}}
+@keyframes sunr{to{transform:rotate(360deg)}}
 #intro .drp{position:absolute;left:50%;top:50%;margin:-6px 0 0 -6px;border-radius:50%;background:var(--red);opacity:0;animation:dp .85s 1.5s cubic-bezier(.12,.75,.25,1) forwards}
 @keyframes dp{0%{opacity:1;transform:translate(0,0) scale(.5)}65%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.2)}}
-#intro .wm{position:absolute;top:116px;left:50%;transform:translateX(-50%);white-space:nowrap;display:flex;font-family:var(--serif);font-weight:800;font-size:clamp(26px,5vw,40px);letter-spacing:-.03em;color:var(--ink);overflow:hidden;padding:2px 4px 6px}
+#intro .wm{position:absolute;top:134px;left:50%;transform:translateX(-50%);white-space:nowrap;display:flex;font-family:var(--serif);font-weight:800;font-size:clamp(26px,5vw,40px);letter-spacing:-.03em;color:var(--ink);overflow:hidden;padding:2px 4px 6px}
 #intro .wm span{display:inline-block;transform:translateY(120%);animation:up .6s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(2.3s + var(--k)*.035s)}
 @keyframes up{to{transform:none}}
 body.introing{overflow:hidden}
@@ -120,7 +129,7 @@ body.introing{overflow:hidden}
 </style>
 </head>
 <body class="introing">
-<div id="intro" aria-hidden="true"><div class="rd"></div><div class="box"><div class="tile">ñ</div><div class="wm" id="wm"></div></div></div>
+<div id="intro" aria-hidden="true"><div class="rd"></div><div class="box"><svg class="rays" viewBox="-75 -75 150 150"><g transform="rotate(0)"><path style="--r:0" d="M0-56V-68"/></g><g transform="rotate(30)"><path style="--r:1" d="M0-56V-63"/></g><g transform="rotate(60)"><path style="--r:2" d="M0-56V-68"/></g><g transform="rotate(90)"><path style="--r:3" d="M0-56V-63"/></g><g transform="rotate(120)"><path style="--r:4" d="M0-56V-68"/></g><g transform="rotate(150)"><path style="--r:5" d="M0-56V-63"/></g><g transform="rotate(180)"><path style="--r:6" d="M0-56V-68"/></g><g transform="rotate(210)"><path style="--r:7" d="M0-56V-63"/></g><g transform="rotate(240)"><path style="--r:8" d="M0-56V-68"/></g><g transform="rotate(270)"><path style="--r:9" d="M0-56V-63"/></g><g transform="rotate(300)"><path style="--r:10" d="M0-56V-68"/></g><g transform="rotate(330)"><path style="--r:11" d="M0-56V-63"/></g></svg><div class="tile"><b>ñ</b></div><div class="wm" id="wm"></div></div></div>
 <script>
 (function(){
  var h=document.documentElement, it=document.getElementById("intro"), still=!1;
@@ -172,7 +181,7 @@ h3{font-family:var(--serif);font-weight:400;font-size:20px;margin:0 0 10px}
  .wrap>.kick,.wrap>h1{display:none}
  .nav{position:fixed;left:0;top:0;bottom:0;width:244px;margin:0;padding:22px 14px 20px;flex-direction:column;gap:2px;overflow-y:auto;overflow-x:hidden;background:linear-gradient(180deg,var(--side1),var(--side2));border-bottom:0;border-right:1px solid var(--side2)}
  .nav .brand{display:flex;align-items:center;gap:10px;padding:2px 8px 18px;color:#fff6fb;font-family:var(--serif);font-size:19px;line-height:1.1}
- .nav .brand i{width:30px;height:30px;border-radius:9px;background:var(--red);display:grid;place-items:center;font-style:normal;font-size:15px;color:#fff;flex:none}
+ .nav .brand i{width:30px;height:30px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-style:normal;font-size:16px;line-height:1;padding-bottom:2px;color:#fff;flex:none}
  .nav .nl{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ond);opacity:.7;padding:16px 12px 6px}
  .nav button{width:100%;padding:9px 12px;border-radius:11px;color:var(--ond)}
  .nav button:hover{color:#fff;background:var(--navhov)}
@@ -295,7 +304,11 @@ audio{width:100%;margin-top:10px}
 .sig{margin-top:6px}.sig .hb{height:66px;margin:0;color:var(--ink)}
 .ph .tag .hb{height:1.95em;margin:-.8em 0 -.7em .1em}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:19px}
-.logo i{width:32px;height:32px;border-radius:10px;background:var(--red);color:#fff;display:grid;place-items:center;font-style:normal;font-size:16px}
+.logo i{width:32px;height:32px;border-radius:50%;background:var(--sun);color:#fff;display:grid;place-items:center;font-style:normal;font-size:17px;line-height:1;padding-bottom:2px}
+:root{--sun:linear-gradient(150deg,var(--tan) -12%,var(--red) 62%)}
+.logo i,.nav .brand i{position:relative}
+.logo i::after,.nav .brand i::after{content:"";position:absolute;inset:-7px;border-radius:50%;background:repeating-conic-gradient(from -6deg,var(--tan) 0 12deg,transparent 12deg 30deg);-webkit-mask:radial-gradient(closest-side,transparent 80%,#000 82%);mask:radial-gradient(closest-side,transparent 80%,#000 82%);opacity:0;transform:scale(.7) rotate(-40deg);transition:opacity .25s,transform .6s cubic-bezier(.34,1.56,.64,1);pointer-events:none}
+.logo:hover i::after,.nav .brand:hover i::after{opacity:1;transform:none}
 .top nav{display:flex;gap:20px;margin-left:10px;font-size:14.5px;font-weight:500;color:var(--mute)}
 .top nav a:hover{color:var(--ink)}
 .top .sp{flex:1}
