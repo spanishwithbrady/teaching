@@ -43,6 +43,24 @@
       line-height: 1.6;
     }
   </style>
+<style>
+    :root { --ser-card:#ffffff; }
+    .ser-drill { margin-top:16px; }
+    .ser-drill .sd-prog { height:5px;background:var(--border);border-radius:99px;overflow:hidden;margin-bottom:14px; }
+    .ser-drill .sd-prog-fill { height:100%;background:var(--green);border-radius:99px;transition:width .4s ease;width:0%; }
+    .ser-drill .sd-card { background:var(--ser-card);border:1.5px solid var(--border);border-radius:12px;padding:28px 20px 22px;text-align:center; }
+    .ser-drill .sd-prompt { font-size:1.1rem;font-weight:700;margin-bottom:20px;line-height:1.6; }
+    .ser-drill .sd-input { width:100%;max-width:260px;padding:10px 14px;border:1.5px solid var(--border);border-radius:8px;font-size:1rem;font-family:inherit;background:var(--bg);color:var(--brown);outline:none;text-align:center; }
+    .ser-drill .sd-input:focus { border-color:var(--green); }
+    .ser-drill .sd-fb { min-height:22px;margin:10px 0 4px;font-size:.88rem;font-weight:600; }
+    .ser-drill .sd-btns { display:flex;justify-content:center;gap:10px;margin-top:12px; }
+    .ser-drill .sd-btn { padding:9px 24px;border:none;border-radius:8px;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit; }
+    .ser-drill .sd-check { background:var(--green);color:#fff; }
+    .ser-drill .sd-next { background:var(--warm-brown,#b3125b);color:#fff; }
+    .ser-drill .sd-summary { text-align:center;padding:28px 20px; }
+    .ser-drill .sd-sum-score { font-size:2rem;font-weight:700;color:var(--green);margin-bottom:16px; }
+    .ser-drill .sd-retry { background:var(--green);color:#fff;padding:10px 28px;border:none;border-radius:8px;font-size:.95rem;font-weight:600;cursor:pointer;font-family:inherit; }
+  </style>
 </head>
 <body>
 
@@ -271,6 +289,19 @@
           <tr><td><strong>PEDIR</strong></td><td>e→i</td><td><span class="lang-en">to order (specific verb)</span><span class="lang-zh">点（专门用于点餐）</span></td><td>Voy a pedir el gazpacho.</td></tr>
         </table>
 
+        <h4><span class="lang-en">Full forms: QUERER, PEDIR, PODER</span><span class="lang-zh">完整变位：QUERER、PEDIR、PODER</span></h4>
+        <table>
+          <tr><th><span class="lang-en">Pronoun</span><span class="lang-zh">人称</span></th><th>QUERER (e→ie)</th><th>PEDIR (e→i)</th><th>PODER (o→ue)</th></tr>
+          <tr><td>yo</td><td><strong>quiero</strong></td><td><strong>pido</strong></td><td><strong>puedo</strong></td></tr>
+          <tr><td>tú</td><td><strong>quieres</strong></td><td><strong>pides</strong></td><td><strong>puedes</strong></td></tr>
+          <tr><td>él / ella / usted</td><td><strong>quiere</strong></td><td><strong>pide</strong></td><td><strong>puede</strong></td></tr>
+          <tr><td>nosotros/as</td><td><strong>queremos</strong></td><td><strong>pedimos</strong></td><td><strong>podemos</strong></td></tr>
+          <tr><td>vosotros/as</td><td><strong>queréis</strong></td><td><strong>pedís</strong></td><td><strong>podéis</strong></td></tr>
+          <tr><td>ellos/as / ustedes</td><td><strong>quieren</strong></td><td><strong>piden</strong></td><td><strong>pueden</strong></td></tr>
+        </table>
+        <p class="lang-en-block">💡 The vowel changes in every form <strong>except nosotros and vosotros</strong>: quiero, but queremos.</p>
+        <p class="lang-zh-block">💡 除了 <strong>nosotros 和 vosotros</strong>，其他人称的元音都要变：quiero，但是 queremos。</p>
+
         <p class="lang-en-block">💡 <strong>"Quisiera"</strong> is a fixed polite chunk meaning "I would like" — more formal than "quiero". Useful for ordering: "Quisiera la tortilla española, por favor."</p>
         <p class="lang-zh-block">💡 <strong>"Quisiera"</strong> 是一个固定的礼貌用语，意为"我想要"——比 "quiero" 更正式。常用于点餐："Quisiera la tortilla española, por favor."</p>
 
@@ -459,6 +490,88 @@
           <li>描述一次你第一次尝试西班牙菜的经历。</li>
           <li>大声点一份完整的三道菜套餐，包括饮品。</li>
         </ol>
+      </div>
+    </details>
+
+    <details class="panel">
+      <summary>
+        <span class="panel-num">+</span>
+        <span class="panel-title"><span class="lang-en">Prices · ¿Cuánto es?</span><span class="lang-zh">价格 · ¿Cuánto es?</span></span>
+        <svg class="panel-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+      </summary>
+      <div class="panel-body">
+        <table>
+          <tr><th><span class="lang-en">Question</span><span class="lang-zh">问题</span></th><th><span class="lang-en">Meaning</span><span class="lang-zh">意思</span></th><th><span class="lang-en">Typical answer</span><span class="lang-zh">常见回答</span></th></tr>
+          <tr><td><strong>¿Cuánto es?</strong></td><td><span class="lang-en">How much is it? (the total)</span><span class="lang-zh">一共多少钱？</span></td><td>Son veinticuatro euros.</td></tr>
+          <tr><td><strong>¿Cuánto cuesta el menú?</strong></td><td><span class="lang-en">How much is the set menu? (one thing)</span><span class="lang-zh">套餐多少钱？（一样东西）</span></td><td>Cuesta doce euros.</td></tr>
+          <tr><td><strong>¿Cuánto cuestan los postres?</strong></td><td><span class="lang-en">How much are the desserts? (several)</span><span class="lang-zh">甜点多少钱？（几样东西）</span></td><td>Cuestan cinco euros.</td></tr>
+          <tr><td><strong>¿Puedo pagar con tarjeta?</strong></td><td><span class="lang-en">Can I pay by card?</span><span class="lang-zh">可以刷卡吗？</span></td><td>Sí, claro.</td></tr>
+          <tr><td><strong>¿Puedo pagar en efectivo?</strong></td><td><span class="lang-en">Can I pay in cash?</span><span class="lang-zh">可以付现金吗？</span></td><td>Sí, por supuesto.</td></tr>
+        </table>
+        <p class="lang-en-block">💡 One thing: <strong>cuesta</strong>. Several things: <strong>cuestan</strong>. For the total, use <strong>¿Cuánto es?</strong> and answer with <strong>son</strong>: Son diez euros.</p>
+        <p class="lang-zh-block">💡 一样东西用 <strong>cuesta</strong>，几样东西用 <strong>cuestan</strong>。问总价用 <strong>¿Cuánto es?</strong>，回答用 <strong>son</strong>：Son diez euros.</p>
+        <p class="lang-en-block">💡 Spanish writes prices with a comma: <strong>3,50 €</strong> = <em>tres euros con cincuenta</em>. Before <em>euros</em>, uno gets shorter: <strong>un euro, veintiún euros</strong>.</p>
+        <p class="lang-zh-block">💡 西班牙语的价格用逗号：<strong>3,50 €</strong> = <em>tres euros con cincuenta</em>。在 <em>euros</em> 前面，uno 要缩短：<strong>un euro, veintiún euros</strong>。</p>
+        <h4><span class="lang-en">Quick practice — write the price in words</span><span class="lang-zh">快速练习 — 用西语写出价格</span></h4>
+        <div style="margin-top:16px;">
+          <div class="ser-drill">
+            <div class="sd-prog"><div class="sd-prog-fill" id="eur-progFill"></div></div>
+            <div class="sd-card" id="eur-qWrap">
+              <div class="sd-prompt" id="eur-prompt"></div>
+              <input class="sd-input" id="eur-input" type="text" placeholder="in Spanish..." autocomplete="off" autocorrect="off" spellcheck="false">
+              <div class="sd-fb" id="eur-fb"></div>
+              <div class="sd-btns">
+                <button class="sd-btn sd-check" id="eur-checkBtn">Check</button>
+                <button class="sd-btn sd-next" id="eur-nextBtn" style="display:none;">Next →</button>
+              </div>
+            </div>
+            <div class="sd-summary" id="eur-summary" style="display:none;">
+              <div class="sd-sum-score" id="eur-sumScore"></div>
+              <button class="sd-btn sd-retry" id="eur-retryBtn">↩ Try again</button>
+            </div>
+          </div>
+        </div>
+        <script>
+        (function(){
+          var data = [{"prompt": "1 €", "answer": "un euro"}, {"prompt": "8 €", "answer": "ocho euros"}, {"prompt": "12 €", "answer": "doce euros"}, {"prompt": "15 €", "answer": "quince euros"}, {"prompt": "21 €", "answer": "veintiún euros", "alt": ["veintiun euros"]}, {"prompt": "34 €", "answer": "treinta y cuatro euros"}, {"prompt": "50 €", "answer": "cincuenta euros"}, {"prompt": "100 €", "answer": "cien euros"}, {"prompt": "3,50 €", "answer": "tres euros con cincuenta", "alt": ["tres con cincuenta", "tres cincuenta", "tres euros y cincuenta céntimos", "tres euros con cincuenta céntimos"]}, {"prompt": "12,20 €", "answer": "doce euros con veinte", "alt": ["doce con veinte", "doce veinte", "doce euros y veinte céntimos", "doce euros con veinte céntimos"]}];
+          var P = 'eur';
+          function $(s){ return document.getElementById(P+'-'+s); }
+          function norm(s){ return s.trim().toLowerCase().replace(/\s+/g,' ')
+            .replace(/á/g,'a').replace(/é/g,'e').replace(/í/g,'i').replace(/ó/g,'o').replace(/ú/g,'u').replace(/¿|\?/g,''); }
+          function shuffle(a){ for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;} return a; }
+          var deck = shuffle(data.slice()), idx = 0, correct = 0;
+          function show(){
+            $('prompt').textContent = deck[idx].prompt;
+            $('input').value=''; $('fb').textContent=''; $('fb').style.color='';
+            $('checkBtn').style.display='inline-block'; $('nextBtn').style.display='none';
+            $('input').disabled=false; $('input').focus();
+            $('progFill').style.width=(idx/deck.length*100)+'%';
+          }
+          function check(){
+            var d=deck[idx], v=norm($('input').value);
+            var ok = v===norm(d.answer) || (d.alt && d.alt.some(function(a){return v===norm(a);}));
+            if(ok){ correct++; $('fb').style.color='var(--green,#38763a)'; $('fb').textContent='✓ '+d.answer; }
+            else { $('fb').style.color='#ae3020'; $('fb').textContent='✗  '+d.answer; }
+            $('input').disabled=true; $('checkBtn').style.display='none'; $('nextBtn').style.display='inline-block';
+          }
+          function next(){
+            idx++;
+            if(idx>=deck.length){ $('qWrap').style.display='none'; $('summary').style.display='block';
+              $('progFill').style.width='100%'; $('sumScore').textContent=correct+' / '+deck.length; }
+            else show();
+          }
+          $('checkBtn').addEventListener('click',check);
+          $('nextBtn').addEventListener('click',next);
+          $('input').addEventListener('keydown',function(e){ if(e.key==='Enter'){ if(!$('input').disabled) check(); else next(); }});
+          $('retryBtn').addEventListener('click',function(){
+            deck=shuffle(data.slice()); idx=0; correct=0;
+            $('qWrap').style.display=''; $('summary').style.display='none'; show();
+          });
+          show();
+        })();
+        </script>
+        <p class="lang-en-block"><strong>Speaking:</strong> order two things from a menu, then ask <em>¿Cuánto es?</em> Your teacher says the price and you write it down.</p>
+        <p class="lang-zh-block"><strong>口语：</strong>从菜单上点两样东西，然后问 <em>¿Cuánto es?</em> 老师说价格，你写下来。</p>
       </div>
     </details>
 
