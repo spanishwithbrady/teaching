@@ -786,6 +786,109 @@
 
     <details class="panel">
       <summary>
+        <span class="panel-num">+</span>
+        <span class="panel-title"><span class="lang-en">Numbers 0–20 · Mi número</span><span class="lang-zh">数字 0–20 · 我的号码</span></span>
+        <svg class="panel-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
+      </summary>
+      <div class="panel-body">
+        <h4><span class="lang-en">Numbers 0–20</span><span class="lang-zh">数字 0–20</span></h4>
+        <table>
+          <tr><th>#</th><th>Spanish</th><th>中文</th></tr>
+          <tr><td>0</td><td><strong>cero</strong></td><td>零</td></tr>
+          <tr><td>1</td><td><strong>uno</strong></td><td>一</td></tr>
+          <tr><td>2</td><td><strong>dos</strong></td><td>二</td></tr>
+          <tr><td>3</td><td><strong>tres</strong></td><td>三</td></tr>
+          <tr><td>4</td><td><strong>cuatro</strong></td><td>四</td></tr>
+          <tr><td>5</td><td><strong>cinco</strong></td><td>五</td></tr>
+          <tr><td>6</td><td><strong>seis</strong></td><td>六</td></tr>
+          <tr><td>7</td><td><strong>siete</strong></td><td>七</td></tr>
+          <tr><td>8</td><td><strong>ocho</strong></td><td>八</td></tr>
+          <tr><td>9</td><td><strong>nueve</strong></td><td>九</td></tr>
+          <tr><td>10</td><td><strong>diez</strong></td><td>十</td></tr>
+          <tr><td>11</td><td><strong>once</strong></td><td>十一</td></tr>
+          <tr><td>12</td><td><strong>doce</strong></td><td>十二</td></tr>
+          <tr><td>13</td><td><strong>trece</strong></td><td>十三</td></tr>
+          <tr><td>14</td><td><strong>catorce</strong></td><td>十四</td></tr>
+          <tr><td>15</td><td><strong>quince</strong></td><td>十五</td></tr>
+          <tr><td>16</td><td><strong>dieciséis</strong></td><td>十六</td></tr>
+          <tr><td>17</td><td><strong>diecisiete</strong></td><td>十七</td></tr>
+          <tr><td>18</td><td><strong>dieciocho</strong></td><td>十八</td></tr>
+          <tr><td>19</td><td><strong>diecinueve</strong></td><td>十九</td></tr>
+          <tr><td>20</td><td><strong>veinte</strong></td><td>二十</td></tr>
+        </table>
+        <div class="note-box">
+          <p class="lang-en-block">💡 <strong>uno</strong> becomes <strong>un</strong> before a masculine noun (<em>un libro</em>) and <strong>una</strong> before a feminine one (<em>una casa</em>). 16–19 are written as one word: <em>dieci</em> + 6, 7, 8, 9.</p>
+          <p class="lang-zh-block">💡 <strong>uno</strong> 在阳性名词前变成 <strong>un</strong>（<em>un libro</em>），在阴性名词前变成 <strong>una</strong>（<em>una casa</em>）。16–19 写成一个词：<em>dieci</em> + 6、7、8、9。</p>
+        </div>
+        <h4><span class="lang-en">Say your phone number</span><span class="lang-zh">说出你的电话号码</span></h4>
+        <p class="lang-en-block">Say each digit one by one, or in pairs: <em>Mi número es el seis, uno, dos, tres, cuatro, cinco, seis, siete, ocho.</em> Ask: <em>¿Cuál es tu número de teléfono?</em></p>
+        <p class="lang-zh-block">把数字一个一个念，或者两个两个念：<em>Mi número es el seis, uno, dos, tres, cuatro, cinco, seis, siete, ocho.</em> 提问：<em>¿Cuál es tu número de teléfono?</em></p>
+        <h4><span class="lang-en">Quick practice — write the number in Spanish</span><span class="lang-zh">快速练习 — 用西语写出数字</span></h4>
+        <div style="margin-top:16px;">
+          <div class="ser-drill">
+            <div class="sd-prog"><div class="sd-prog-fill" id="n20-progFill"></div></div>
+            <div class="sd-card" id="n20-qWrap">
+              <div class="sd-prompt" id="n20-prompt"></div>
+              <input class="sd-input" id="n20-input" type="text" placeholder="in Spanish..." autocomplete="off" autocorrect="off" spellcheck="false">
+              <div class="sd-fb" id="n20-fb"></div>
+              <div class="sd-btns">
+                <button class="sd-btn sd-check" id="n20-checkBtn">Check</button>
+                <button class="sd-btn sd-next" id="n20-nextBtn" style="display:none;">Next →</button>
+              </div>
+            </div>
+            <div class="sd-summary" id="n20-summary" style="display:none;">
+              <div class="sd-sum-score" id="n20-sumScore"></div>
+              <button class="sd-btn sd-retry" id="n20-retryBtn">↩ Try again</button>
+            </div>
+          </div>
+        </div>
+        <script>
+        (function(){
+          var data = [{"prompt": "3", "answer": "tres"}, {"prompt": "8", "answer": "ocho"}, {"prompt": "12", "answer": "doce"}, {"prompt": "15", "answer": "quince"}, {"prompt": "9", "answer": "nueve"}, {"prompt": "17", "answer": "diecisiete"}, {"prompt": "5", "answer": "cinco"}, {"prompt": "20", "answer": "veinte"}, {"prompt": "14", "answer": "catorce"}, {"prompt": "6", "answer": "seis"}, {"prompt": "19", "answer": "diecinueve"}, {"prompt": "11", "answer": "once"}, {"prompt": "16", "answer": "dieciséis"}, {"prompt": "0", "answer": "cero"}];
+          var P = 'n20';
+          function $(s){ return document.getElementById(P+'-'+s); }
+          function norm(s){ return s.trim().toLowerCase().replace(/\s+/g,' ')
+            .replace(/á/g,'a').replace(/é/g,'e').replace(/í/g,'i').replace(/ó/g,'o').replace(/ú/g,'u').replace(/¿|\?/g,''); }
+          function shuffle(a){ for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;} return a; }
+          var deck = shuffle(data.slice()), idx = 0, correct = 0;
+          function show(){
+            $('prompt').textContent = deck[idx].prompt;
+            $('input').value=''; $('fb').textContent=''; $('fb').style.color='';
+            $('checkBtn').style.display='inline-block'; $('nextBtn').style.display='none';
+            $('input').disabled=false; $('input').focus();
+            $('progFill').style.width=(idx/deck.length*100)+'%';
+          }
+          function check(){
+            var d=deck[idx], v=norm($('input').value);
+            var ok = v===norm(d.answer) || (d.alt && d.alt.some(function(a){return v===norm(a);}));
+            if(ok){ correct++; $('fb').style.color='var(--green,#38763a)'; $('fb').textContent='✓ '+d.answer; }
+            else { $('fb').style.color='#ae3020'; $('fb').textContent='✗  '+d.answer; }
+            $('input').disabled=true; $('checkBtn').style.display='none'; $('nextBtn').style.display='inline-block';
+          }
+          function next(){
+            idx++;
+            if(idx>=deck.length){ $('qWrap').style.display='none'; $('summary').style.display='block';
+              $('progFill').style.width='100%'; $('sumScore').textContent=correct+' / '+deck.length; }
+            else show();
+          }
+          $('checkBtn').addEventListener('click',check);
+          $('nextBtn').addEventListener('click',next);
+          $('input').addEventListener('keydown',function(e){ if(e.key==='Enter'){ if(!$('input').disabled) check(); else next(); }});
+          $('retryBtn').addEventListener('click',function(){
+            deck=shuffle(data.slice()); idx=0; correct=0;
+            $('qWrap').style.display=''; $('summary').style.display='none'; show();
+          });
+          show();
+        })();
+        </script>
+        <p class="lang-en-block"><strong>Speaking:</strong> say your phone number out loud, then ask a partner (or your teacher) for theirs and write it down in words.</p>
+        <p class="lang-zh-block"><strong>口语：</strong>大声说出你的电话号码，然后问搭档（或老师）的号码，并用单词写下来。</p>
+
+      </div>
+    </details>
+
+    <details class="panel">
+      <summary>
         <span class="panel-num">9</span>
         <span class="panel-title"><span class="lang-en">Homework</span><span class="lang-zh">课后作业</span></span>
         <svg class="panel-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l4 4 4-4"/></svg>
