@@ -286,6 +286,8 @@ html:not([data-lang=zh]) .l-zh,html[data-lang=zh] .l-en{display:none}
 @media (max-width:860px){.hs.sm::after{content:"";position:absolute;inset:-7px -4px}}
 /* the colour preview stays on the front page only */
 body.in-app .themes{display:none}
+.playb{font:inherit;display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:#ffc637;color:#0b3247;border:0;border-radius:18px;padding:16px 20px;margin:0 0 16px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.playb:hover{transform:translateY(-2px);box-shadow:0 16px 28px -18px rgba(11,50,71,.6)}.playb .pbi{font-size:34px;line-height:1}.playb b{display:block;font-family:var(--serif);font-size:21px;line-height:1.2}.playb i{font-style:normal;font-size:14.5px;font-weight:500}.playb .pba{margin-left:auto;font-size:26px;font-weight:700}
 </style>
 </head>
 <body class="introing">
@@ -825,7 +827,8 @@ footer.ft .in{max-width:var(--max);margin:0 auto}
   <div id="flagrow" style="margin-top:12px"></div>
  </div>
  <p class="how"><b>How it works.</b> Go through the tabs in order. Free sections check themselves. Plus adds extra practice. Feedback sections come to Brady, who corrects them by hand.</p>
- <div class="pills">
+ <button type="button" class="playb" id="playB"></button>
+<div class="pills">
   <div class="pill red"><b id="pDone">0/7</b><span>practice sections done</span></div>
   <div class="pill"><b>~45</b><span>minutes</span></div>
  </div>
@@ -954,7 +957,7 @@ footer.ft .in{max-width:var(--max);margin:0 auto}
 </div></div>
 <div id="toast" role="status"></div>
 
-<script src="dict.js?v=2"></script>
+<script src="dict.js?v=3"></script>
 <script src="units.js?v=2"></script>
 <script src="maps.js?v=1"></script>
 <script>
@@ -972,7 +975,7 @@ const TABS = [
  ["vocab","2 · Vocabulario","","vocab"],
  ["gram","3 · Gramática","","gram"],
  ["tiempos","4 · Verbos","","tiempos"],
- ["juego","★ Especial","","juego"],
+ ["juego","🎮 Juego","","juego"],
  ["lectura","5 · Lectura","","lectura"],
  ["cloze","5b · Rellena el texto","Plus","cloze"],
  ["cuentame","5c · Cuéntame","Feedback",""],
@@ -1355,10 +1358,10 @@ renderAcct();
  if(st&&matchMedia("(pointer:fine)").matches) document.querySelector(".hero").addEventListener("pointermove",e=>{ const r=innerWidth; st.style.setProperty("--mx",((e.clientX/r-.5)*-22)+"px"); st.style.setProperty("--my",((e.clientY/innerHeight-.5)*-16)+"px"); });
 })();
 function route(){
- const h=location.hash, m=h.match(/^#unidad-(\d+b?)$/), inApp=!!(m&&U[m[1]]);
+ const h=location.hash, m=h.match(/^#unidad-(\d+b?)(?:\/(\w+))?$/), inApp=!!(m&&U[m[1]]);
  $("#site").hidden=inApp; $("#app").hidden=!inApp;
  document.body.classList.toggle("in-app",inApp);
- if(inApp){ if(m[1]!==CUR||!route.on){ route.on=1; renderUnit(m[1]); show("overview"); } window.scrollTo(0,0); }
+ if(inApp){ if(m[1]!==CUR||!route.on){ route.on=1; renderUnit(m[1]); show("overview"); } if(m[2]&&document.getElementById("p-"+m[2])) show(m[2]); window.scrollTo(0,0); }
  else { document.title=window.__t0="Español con Brady"; unitCards(); const el=h.length>1&&h!=="#home"?document.getElementById(h.slice(1)):null; if(el) el.scrollIntoView(); else window.scrollTo(0,0); const lc=route.on&&h==="#unidades"&&document.querySelector('.uc[href="#unidad-'+CUR+'"]'); if(lc){ lc.classList.add("last"); lc.scrollIntoView({block:"center"}); } }
 }
 window.addEventListener("hashchange",route);
@@ -1986,7 +1989,7 @@ J["17"]={t:"El cuerpo de Mateo",s:"Where is it? Tap the right part. Then help Ma
  const pl=x=>/^l[ao]s/.test(x), B=()=>scene("cuerpo",555,1090,body), C=()=>scene("cara",756,1040,face);
  return [{h:"La cara",run:(h,f)=>tapGame(h,{board:C(),rounds:["el pelo","los ojos","la oreja","la nariz","la boca","los dientes","la garganta"].map(x=>({q:`¿Dónde ${pl(x)?"están":"está"} ${x}?`,a:x==="la boca"?"la boca|los dientes":x,ok:`${pl(x)?"Aquí están":"Aquí está"} ${x}.`}))},f)},
  {h:"El cuerpo",run:(h,f)=>tapGame(h,{board:B(),rounds:["la cabeza","el hombro","el brazo","la mano","el pecho","el estómago","la pierna","la rodilla","el tobillo","el pie"].map(x=>({q:`¿Dónde está ${x}?`,a:x,ok:`Aquí está ${x}.`}))},f)},
- {h:"En el médico",s:"Mateo tells you what happened. Where does it hurt?~~Mateo 告诉你发生了什么。他哪里疼？",run:(h,f)=>tapGame(h,{board:B(),wait:2300,rounds:[["Tengo hambre todo el día y después como mucho chocolate.","el estómago","Me duele el estómago."],["Escribo ocho horas al día.","la mano","Me duele la mano."],["Mis zapatos son muy pequeños.","el pie","Me duelen los pies."],["Mi mochila es muy pesada.","el hombro","Me duele el hombro."],["Estudio toda la noche y no duermo.","la cabeza","Me duele la cabeza."],["Tengo mucha tos.","el pecho","Me duele el pecho."],["Juego al tenis todos los días.","el brazo","Me duele el brazo."],["Subo y bajo cinco pisos todos los días.","la rodilla|la pierna","Me duelen las rodillas."]].map(([q,a,ok])=>({q,a,ok}))},f)}]; })()};
+ {h:"En el médico",s:"Each clue says when it hurts and where it is. Tap that part of the body.~~每条线索会说什么时候疼、在什么位置。点那个部位。",run:(h,f)=>tapGame(h,{board:B(),wait:2300,rounds:[["Me duele cuando escribo mucho. Tengo cinco dedos aquí. 🖐️", "la mano", "Me duele la mano."], ["Mis zapatos son muy pequeños y no puedo caminar bien. 👟", "el pie", "Me duelen los pies."], ["Me duele después de comer mucho. Está debajo del pecho. 🍔", "el estómago", "Me duele el estómago."], ["Llevo una mochila muy pesada. Está encima del brazo. 🎒", "el hombro", "Me duele el hombro."], ["Me duele cuando no duermo. Está encima de los hombros. 😵", "la cabeza", "Me duele la cabeza."], ["Me duele cuando tengo tos. Está encima del estómago. 😷", "el pecho", "Me duele el pecho."], ["Me duele cuando juego al tenis. Está entre la mano y el hombro. 🎾", "el brazo", "Me duele el brazo."], ["Me duele cuando subo y bajo las escaleras. Está en el centro de la pierna. 🪜", "la rodilla", "Me duele la rodilla."], ["Me duele cuando corro. Está entre el pie y la pierna. 🏃", "el tobillo", "Me duele el tobillo."]].map(([q,a,ok])=>({q,a,ok}))},f)}]; })()};
 
 // 18 · find a time
 J["18"]={t:"¿Cuándo quedamos?",s:"Lola and Mateo want to meet. Read their plans, then tap the only moment when both are free.~~Lola 和 Mateo 想见面。读他们的计划，然后点两人都有空的唯一时间。",p:[{run:(h,f)=>{ const D=["viernes","sábado","domingo"], S=[["tarde","🌤️ tarde"],["noche","🌙 noche"]]; const Z=[["Quieren ir al cine.",["Lola: El viernes por la tarde voy a trabajar.","Mateo: El viernes por la noche voy a cenar con mis padres.","Mateo: El sábado por la tarde voy a jugar al fútbol.","Lola: El domingo voy a visitar a mi abuela todo el día."],"sábado noche","El sábado por la noche van a ir al cine."],["Quieren cocinar juntos.",["Lola: El fin de semana voy a viajar. Salgo el sábado por la mañana y vuelvo el lunes.","Mateo: El viernes por la noche voy a ir a un concierto."],"viernes tarde","El viernes por la tarde van a cocinar juntos."],["Quieren estudiar español.",["Mateo: El viernes voy a estar en Toledo todo el día.","Lola: El sábado por la noche voy a bailar.","Mateo: El sábado por la tarde pienso descansar.","Lola: El domingo por la tarde voy a comer con Ana."],"domingo noche","El domingo por la noche van a estudiar español."],["Quieren hacer senderismo.",["Lola: No quiero salir por la noche esta semana.","Mateo: El viernes por la tarde voy al médico.","Mateo: El domingo por la tarde voy a limpiar la casa."],"sábado tarde","El sábado por la tarde van a hacer senderismo."]];
@@ -2004,7 +2007,8 @@ J["20"]={t:"La ruta del viaje",s:"Read the travel diary and tap the cities in th
  tapGame(h,{board:`<div class="diary jw" lang="es">${DI.join(" ")}</div>`+laMap(`<polyline class="trl" points=""/>`+pins),order:1,reset:b=>{ b.querySelector(".trl").setAttribute("points",""); },won:(b,x,r)=>{ const t=b.querySelector(".trl"); t.setAttribute("points",(t.getAttribute("points")+" "+PIN_LA[r.a].join(",")).trim()); },rounds:R.map((c,i)=>({q:["¿Adónde fue primero?","¿Y después?","¿Dónde tuvo un problema?","¿Dónde comió muy bien?","¿Adónde fue antes de Buenos Aires?","¿Dónde estuvo al final?"][i],a:c,ok:["Primero fue a la ciudad de México.","Después fue a La Habana.","Tuvo un problema en Bogotá.","Comió muy bien en Lima.","Antes de Buenos Aires fue a Cusco.","Al final estuvo en Buenos Aires."][i]}))},f); }}]};
 
 function renderJuego(n){
- const g=J[n], pn=$("#p-juego"); pn.innerHTML=`<h2>${g.t} <span class="chip">Especial</span></h2><p class="sub">${B(g.s)}</p>`+g.p.map((p,i)=>`<div class="card">${p.h?`<h3>${p.h}</h3>`:""}${p.s?`<p class="sub">${B(p.s)}</p>`:""}<div class="jg" id="jg${i}"></div></div>`).join("");
+ const g=J[n], pn=$("#p-juego"); pn.innerHTML=`<h2>${g.t} <span class="chip">🎮 Juego</span></h2><p class="sub">${B(g.s)}</p>`+g.p.map((p,i)=>`<div class="card">${p.h?`<h3>${p.h}</h3>`:""}${p.s?`<p class="sub">${B(p.s)}</p>`:""}<div class="jg" id="jg${i}"></div></div>`).join("");
+ const pb=$("#playB"); pb.innerHTML=`<span class="pbi">🎮</span><span><b lang="es">${g.t}</b><i>${ZH_SPAN("Play this unit's game","玩本单元的游戏")}</i></span><span class="pba">→</span>`; pb.onclick=()=>show("juego");
  SECTION_GROUPS.juego=["juego"]; const did=new Set(); const need=g.p.length-(n==="9"?1:0);
  g.p.forEach((p,i)=>p.run($("#jg"+i),()=>{ did.add(i); if(did.size>=need){ doneSet.add("juego"); save(); refreshProgress(); } }));
 }

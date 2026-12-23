@@ -906,6 +906,8 @@ const DICT=[
 {"es":"sábado","f":["sábados"],"pos":"noun","en":"Saturday","zh":"周六","u":"","d":0},
 {"es":"domingo","f":["domingos"],"pos":"noun","en":"Sunday","zh":"周日","u":"","d":0},
 {"es":"café","f":["cafés"],"pos":"noun","en":"coffee; café","zh":"咖啡；咖啡馆","u":"","d":0},
+{"es":"dedo","f":["dedos"],"pos":"noun","en":"finger","zh":"手指","u":"","d":0},
+{"es":"escalera","f":["escaleras"],"pos":"noun","en":"stairs","zh":"楼梯","u":"","d":0},
 {"es":"ser","f":["soy","eres","es","somos","son"],"pos":"verb","en":"to be (identity, origin, profession)","zh":"是（表示身份、国籍、职业）","ex":"Soy de México. Ella es profesora.","d":1,"u":"2","g":"Básico"},
 {"es":"yo","f":[],"pos":"pronoun","en":"I","zh":"我","ex":"Yo soy Brady.","d":1,"u":"2","g":"Básico"},
 {"es":"tú","f":[],"pos":"pronoun","en":"you (informal)","zh":"你","ex":"¿Tú eres de España?","d":1,"u":"2","g":"Básico"},
