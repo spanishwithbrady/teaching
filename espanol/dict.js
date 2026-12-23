@@ -814,6 +814,7 @@ const DICT=[
 {"es":"bebida","f":["bebidas"],"pos":"noun","en":"drink","zh":"饮料","u":"","d":0},
 {"es":"comida","f":["comidas"],"pos":"noun","en":"food, lunch","zh":"食物；午饭","u":"","d":0},
 {"es":"final","f":[],"pos":"noun","en":"end","zh":"结尾；最后","u":"","d":0},
+{"es":"primer","f":["primera"],"pos":"adjective","en":"first","zh":"第一","u":"","d":0},
 {"es":"segundo","f":["segunda"],"pos":"adjective","en":"second","zh":"第二","u":"","d":0},
 {"es":"euro","f":["euros"],"pos":"noun","en":"euro","zh":"欧元","u":"","d":0},
 {"es":"tarjeta","f":["tarjetas"],"pos":"noun","en":"card","zh":"卡","u":"","d":0},
