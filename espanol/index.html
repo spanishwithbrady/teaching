@@ -283,6 +283,7 @@ html:not([data-lang=zh]) .l-zh,html[data-lang=zh] .l-en{display:none}
 .p-ajuego{color:inherit}
 @media (max-width:560px){.drs{grid-template-columns:1fr}.fig{max-width:230px;margin:0 auto}.jcards{grid-template-columns:repeat(3,1fr);gap:8px}.jcards.sus{grid-template-columns:1fr 1fr}.ckw{justify-content:center}.bins .btn{padding:12px 15px}.tree .jc{width:68px;padding:5px}.tree .je{font-size:30px}.tree .gp{padding:5px;gap:5px}.la .pn .lb{font-size:20px}.lb2{font-size:16.5px}.pn .lb{font-size:22px}.jq{font-size:18px}.big1{font-size:24px}}
 .jg [hidden]{display:none!important}
+@media (max-width:860px){.hs.sm::after{content:"";position:absolute;inset:-7px -4px}}
 /* the colour preview stays on the front page only */
 body.in-app .themes{display:none}
 </style>
@@ -1774,7 +1775,7 @@ function tapGame(host,o,fin){
  host._skip=()=>{ while(rs[i]){ const k=rs[i].a.split("|")[0]; if(!bd.querySelector(`[data-k="${k}"]`)) return "no key "+k; i++; } end(); return ""; };
  start();
 }
-const scene=(img,W,H,spots)=>`<div class="jsc" style="aspect-ratio:${W}/${H};--w:${W/H}"><img src="img/juego-${img}.webp" alt="">${spots.map(s=>`<button type="button" class="hs" data-k="${s[0]}" data-n="${s[5]||s[0]}" aria-label="${s[5]||s[0]}" style="left:${(s[1]-s[3])/W*100}%;top:${(s[2]-s[4])/H*100}%;width:${s[3]*2/W*100}%;height:${s[4]*2/H*100}%"></button>`).join("")}</div>`;
+const scene=(img,W,H,spots)=>`<div class="jsc" style="aspect-ratio:${W}/${H};--w:${W/H}"><img src="img/juego-${img}.webp" alt="">${spots.map(s=>`<button type="button" class="hs${W===746&&s[3]<30?" sm":""}" data-k="${s[0]}" data-n="${s[5]||s[0]}" aria-label="${s[5]||s[0]}" style="left:${(s[1]-s[3])/W*100}%;top:${(s[2]-s[4])/H*100}%;width:${s[3]*2/W*100}%;height:${s[4]*2/H*100}%"></button>`).join("")}</div>`;
 const spainMap=(cs,lab)=>`<div class="jmap"><svg viewBox="0 0 700 560" role="img" aria-label="Mapa de España">${MAPA_ES.map(c=>`<path class="ld${c[0]?" me":""}" d="${c[1]}"/>`).join("")}<g class="cmp"><circle cx="640" cy="485" r="34"/><text x="640" y="470">N</text><text x="640" y="512">S</text><text x="618" y="491">O</text><text x="662" y="491">E</text></g>${cs.map(c=>{ const [x,y]=PIN_ES[c]; return `<g class="pn" data-k="${c}" data-n="${c}" tabindex="0"><circle class="hit" cx="${x}" cy="${y}" r="${lab?34:23}"/>${lab&&lab[c]?`<circle class="bg" cx="${x}" cy="${y-6}" r="25"/><text class="ic" x="${x}" y="${y+3}">${lab[c]}</text>`:`<circle class="dt" cx="${x}" cy="${y}" r="8"/>`}<text class="lb" x="${x}" y="${y+(lab?36:c==="Granada"?-15:27)}">${c}</text></g>`; }).join("")}</svg></div>`;
 const faces=(l,c)=>`<div class="jcards ${c||""}">${l.map(x=>`<button type="button" class="jc" data-k="${x[0]}" data-n="${x[3]||x[1]}">${x[2]}<b>${x[1]}</b></button>`).join("")}</div>`;
 const ph=n=>`<img src="img/cara-${n}.webp" alt="" loading="lazy">`, emo=e=>`<span class="je">${e}</span>`;
