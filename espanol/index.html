@@ -1254,17 +1254,19 @@ function sendWork(w){
 let esVoice=null;
 function pickEs(){ const v=speechSynthesis.getVoices(); esVoice=v.find(x=>/^es/i.test(x.lang))||null; }
 if("speechSynthesis" in window){ pickEs(); speechSynthesis.onvoiceschanged=pickEs; }
-const CLIPS={};  // recordings by Brady: { "español": "data:audio/mp4;base64,..." }. Empty = computer voice is used.
+const CLIPS={"hola":"audio/hola.mp3"};  // recordings by Brady, word in lower case without final punctuation. Anything not listed uses the computer voice.
+const ALL_BRADY=false;  // set to true only when every word on the site has a recording: it shows "Every word you hear is recorded by Brady"
 let clipAu=null;
 function speakEs(t,rate){
- const key=String(t).trim().toLowerCase();
- if(CLIPS[key]){ try{ if(clipAu) clipAu.pause(); if("speechSynthesis" in window) speechSynthesis.cancel(); clipAu=new Audio(CLIPS[key]); clipAu.play(); return; }catch(e){} }
+ const key=String(t).trim().toLowerCase().replace(/^[¡¿]+|[.!…]+$/g,"");
+ if(clipAu) clipAu.pause();
+ if(CLIPS[key]&&!speakEs.skip){ if("speechSynthesis" in window) speechSynthesis.cancel(); clipAu=new Audio(CLIPS[key]); clipAu.play().catch(e=>{ if(e.name==="AbortError") return; speakEs.skip=true; speakEs(t,rate); speakEs.skip=false; }); return; }
  if(!("speechSynthesis" in window)) return toast("This browser can't play audio.");
  speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(t); u.lang="es-ES"; u.rate=rate||.85; if(esVoice) u.voice=esVoice;
  else if(!speakEs.w){ speakEs.w=1; toast("No Spanish voice found on this device."); }
  speechSynthesis.speak(u);
 }
-document.querySelectorAll(".vb,.vb-faq").forEach(e=>{ e.hidden=!Object.keys(CLIPS).length; });
+document.querySelectorAll(".vb,.vb-faq").forEach(e=>{ e.hidden=!ALL_BRADY; });
 
 // ---------- podcast ----------
 const EPISODES=[ // src: a hosted audio URL (https://...) or a data: URI. Empty = not recorded yet.
