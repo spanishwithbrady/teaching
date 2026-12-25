@@ -1254,7 +1254,7 @@ function sendWork(w){
 let esVoice=null;
 function pickEs(){ const v=speechSynthesis.getVoices(); esVoice=v.find(x=>/^es/i.test(x.lang))||null; }
 if("speechSynthesis" in window){ pickEs(); speechSynthesis.onvoiceschanged=pickEs; }
-const CLIPS={"hola":"audio/hola.mp3"};  // recordings by Brady, word in lower case without final punctuation. Anything not listed uses the computer voice.
+const CLIPS={"hola":"audio/hola.mp3","buenos días":"audio/buenos-dias.mp3","buenas tardes":"audio/buenas-tardes.mp3","buenas noches":"audio/buenas-noches.mp3","adiós":"audio/adios.mp3","hasta luego":"audio/hasta-luego.mp3","hasta mañana":"audio/hasta-manana.mp3","hasta pronto":"audio/hasta-pronto.mp3","nos vemos":"audio/nos-vemos.mp3","por favor":"audio/por-favor.mp3","gracias":"audio/gracias.mp3","de nada":"audio/de-nada.mp3","perdón":"audio/perdon.mp3","lo siento":"audio/lo-siento.mp3","mucho gusto":"audio/mucho-gusto.mp3","igualmente":"audio/igualmente.mp3","cómo te llamas?":"audio/como-te-llamas.mp3","escucha":"audio/escucha.mp3","repite":"audio/repite.mp3","escribe":"audio/escribe.mp3","lee":"audio/lee.mp3","no entiendo":"audio/no-entiendo.mp3","más despacio":"audio/mas-despacio.mp3"};  // recordings by Brady, word in lower case without final punctuation. Anything not listed uses the computer voice.
 const ALL_BRADY=false;  // set to true only when every word on the site has a recording: it shows "Every word you hear is recorded by Brady"
 let clipAu=null;
 function speakEs(t,rate){
